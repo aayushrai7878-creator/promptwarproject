@@ -1,0 +1,22 @@
+# Environment & secrets
+.env
+*.env.local
+
+# Node
+node_modules/
+dist/
+npm-debug.log*
+.mongo-data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
