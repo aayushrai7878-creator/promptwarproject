@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #ffffff;
+    color: #111827;
+    font-family: Inter, system-ui, -apple-system, sans-serif;
+  }
+}
+
+.leaflet-container {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  z-index: 0;
+}
+
+.leaflet-bar,
+.leaflet-tooltip {
+  box-shadow: none !important;
+  border: 1px solid #e5e7eb !important;
+}

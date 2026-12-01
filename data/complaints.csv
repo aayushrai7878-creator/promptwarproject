@@ -1,0 +1,1001 @@
+﻿id,text,category,department,ward,district,created_at,status,reopen_count
+CMP-0067,Ward 22 ki mukhya sadak toot gayi hai aur bade gaddhe ho gaye hain.,roads,PWD,Ward 22 - Palasia,Indore,2026-12-01T12:26:17,open,0
+CMP-0475,Vridhavastha pension 3 mahine se khate mein nahi aayi hai.,pension,Treasury Pension Cell,Ward 25 - Rau,Indore,2026-12-01T11:32:35,open,1
+CMP-0791,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है।,pension,Treasury Pension Cell,Ward 1 - Arera,Bhopal,2026-12-01T11:18:47,closed,0
+CMP-0055,Severe road damage and deep potholes across Ward 22 after drainage work.,roads,PWD,Ward 22 - Palasia,Indore,2026-12-01T10:44:11,in_progress,0
+CMP-0068,"Baarish se sadak par gaddhe aur jalbharav hai, gaadi chalana mushkil hai.",roads,Municipal Works,Ward 22 - Palasia,Indore,2026-12-01T09:29:20,closed,0
+CMP-0007,"पिछले चार दिनों से नल में पानी नहीं आ रहा है, टंकी खाली है।",water,PHED,Ward 14 - Govindpura,Bhopal,2026-12-01T06:28:38,open,0
+CMP-0139,Ration card me naam hone ke baad bhi anaj kam diya ja raha hai.,ration,Food & Civil Supplies,Ward 25 - Rau,Indore,2026-12-01T04:02:13,in_progress,1
+CMP-0590,Tap water pressure is extremely low and muddy water is coming.,water,PHED,Ward 3 - Civil Lines,Jabalpur,2026-12-01T04:01:58,open,0
+CMP-0887,"Is mahine ka ration abhi tak nahi mila, machine kharab bata rahe hain.",ration,Food & Civil Supplies,Ward 4 - Kolar,Bhopal,2026-12-01T02:59:46,open,0
+CMP-0797,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है।,ration,Food & Civil Supplies,Ward 8 - Wright Town,Jabalpur,2026-12-01T01:49:41,open,0
+CMP-0073,"Baarish se sadak par gaddhe aur jalbharav hai, gaadi chalana mushkil hai.",roads,PWD,Ward 22 - Palasia,Indore,2026-12-01T01:43:49,in_progress,0
+CMP-0085,Severe road damage and deep potholes across Ward 22 after drainage work.,roads,PWD,Ward 22 - Palasia,Indore,2026-12-01T01:27:09,in_progress,0
+CMP-0426,Ration card me naam hone ke baad bhi anaj kam diya ja raha hai.,ration,Food & Civil Supplies,Ward 1 - Arera,Bhopal,2026-12-01T00:55:02,open,0
+CMP-0199,Fair price shop is closed during working hours and ration is delayed.,ration,Food & Civil Supplies,Ward 12 - Vijay Nagar,Indore,2026-12-01T00:51:59,in_progress,1
+CMP-0675,Monthly wheat and rice quota was not distributed this month.,ration,Food & Civil Supplies,Ward 20 - Adhartal,Jabalpur,2026-12-01T00:42:49,closed,0
+CMP-0072,Ward 22 ki mukhya sadak toot gayi hai aur bade gaddhe ho gaye hain.,roads,Municipal Works,Ward 22 - Palasia,Indore,2026-11-30T23:09:56,open,0
+CMP-0048,Tap water has completely stopped in our block of the ward.,water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-11-30T22:02:35,open,0
+CMP-0967,Biometric POS machine at ration shop is failing repeatedly.,ration,Food & Civil Supplies,Ward 4 - Kolar,Bhopal,2026-11-30T21:39:58,open,0
+CMP-0093,"Baarish se sadak par gaddhe aur jalbharav hai, gaadi chalana mushkil hai.",roads,PWD,Ward 22 - Palasia,Indore,2026-11-30T21:24:22,open,0
+CMP-0058,"Baarish se sadak par gaddhe aur jalbharav hai, gaadi chalana mushkil hai.",roads,Municipal Works,Ward 22 - Palasia,Indore,2026-11-30T19:07:31,open,0
+CMP-0023,"Subah shaam bilkul pani nahi aa raha, tanki sukhi padi hai.",water,PHED,Ward 14 - Govindpura,Bhopal,2026-11-30T18:20:05,open,0
+CMP-0440,Voltage fluctuation is damaging household appliances.,electricity,DISCOM,Ward 4 - Kolar,Bhopal,2026-11-30T18:17:23,closed,0
+CMP-0082,Ward 22 ki mukhya sadak toot gayi hai aur bade gaddhe ho gaye hain.,roads,Municipal Works,Ward 22 - Palasia,Indore,2026-11-30T17:39:03,open,0
+CMP-0995,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है।,ration,Food & Civil Supplies,Ward 4 - Kolar,Bhopal,2026-11-30T17:22:07,in_progress,1
+CMP-0718,Street lights in the ward have not been working for a week.,electricity,State Electricity Board,Ward 12 - Vijay Nagar,Indore,2026-11-30T16:45:05,closed,0
+CMP-0963,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है।,pension,Treasury Pension Cell,Ward 4 - Kolar,Bhopal,2026-11-30T16:12:07,in_progress,0
+CMP-0045,सुबह से पानी नहीं आया है और टैंकर भी नहीं पहुंचा है।,water,PHED,Ward 14 - Govindpura,Bhopal,2026-11-30T15:48:00,open,0
+CMP-0014,"Subah shaam bilkul pani nahi aa raha, tanki sukhi padi hai.",water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-11-30T15:22:53,open,0
+CMP-0024,"Ward 14 mein pani ki supply 5 din se band hai, turant chalu karwayein.",water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-11-30T13:29:57,open,0
+CMP-0046,"No water supply in Ward 14 for the last four days, overhead tank is empty.",water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-11-30T11:31:38,in_progress,0
+CMP-0099,वार्ड 22 की मुख्य सड़क पर बड़े गड्ढे और जलभराव से आवागमन बाधित है।,roads,PWD,Ward 22 - Palasia,Indore,2026-11-30T06:51:17,open,0
+CMP-0079,वार्ड 22 की मुख्य सड़क पर बड़े गड्ढे और जलभराव से आवागमन बाधित है।,roads,PWD,Ward 22 - Palasia,Indore,2026-11-30T05:08:52,open,0
+CMP-0089,वार्ड 22 की मुख्य सड़क पर बड़े गड्ढे और जलभराव से आवागमन बाधित है।,roads,PWD,Ward 22 - Palasia,Indore,2026-11-30T03:06:23,open,0
+CMP-0086,Main road in Ward 22 is completely broken and flooded with rainwater.,roads,Municipal Works,Ward 22 - Palasia,Indore,2026-11-30T00:48:45,closed,0
+CMP-0084,वार्ड 22 की मुख्य सड़क पर बड़े गड्ढे और जलभराव से आवागमन बाधित है।,roads,Municipal Works,Ward 22 - Palasia,Indore,2026-11-30T00:37:46,open,0
+CMP-0769,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है।,ration,Food & Civil Supplies,Ward 3 - Civil Lines,Jabalpur,2026-11-30T00:37:17,closed,1
+CMP-0148,"Nal mein ganda pani aa raha hai, supply band hai.",water,Municipal Water Works,Ward 8 - Wright Town,Jabalpur,2026-11-29T23:33:02,closed,0
+CMP-0088,"Baarish se sadak par gaddhe aur jalbharav hai, gaadi chalana mushkil hai.",roads,Municipal Works,Ward 22 - Palasia,Indore,2026-11-29T23:23:55,in_progress,0
+CMP-0173,Vridhavastha pension 3 mahine se khate mein nahi aayi hai.,pension,Social Welfare Dept,Ward 12 - Vijay Nagar,Indore,2026-11-29T23:16:55,reopened,1
+CMP-0030,Tap water has completely stopped in our block of the ward.,water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-11-29T23:16:18,open,0
+CMP-0029,Complete water cut since Monday; no tanker or pipeline supply received.,water,PHED,Ward 14 - Govindpura,Bhopal,2026-11-29T21:30:28,in_progress,0
+CMP-0076,Main road in Ward 22 is completely broken and flooded with rainwater.,roads,Municipal Works,Ward 22 - Palasia,Indore,2026-11-29T19:10:43,closed,0
+CMP-0057,Ward 22 ki mukhya sadak toot gayi hai aur bade gaddhe ho gaye hain.,roads,PWD,Ward 22 - Palasia,Indore,2026-11-29T18:54:09,in_progress,0
+CMP-0731,"Transformer se spark aa raha hai, complaint par action nahi hua.",electricity,State Electricity Board,Ward 20 - Adhartal,Jabalpur,2026-11-29T18:04:17,reopened,1
+CMP-0592,Biometric POS machine at ration shop is failing repeatedly.,ration,Food & Civil Supplies,Ward 15 - Garha,Jabalpur,2026-11-29T16:08:52,open,0
+CMP-0603,पिछले तीन महीने से वृद्धावस्था पेंशन खाते में नहीं आई है।,pension,Social Welfare Dept,Ward 15 - Garha,Jabalpur,2026-11-29T15:36:28,in_progress,0
+CMP-0063,"Baarish se sadak par gaddhe aur jalbharav hai, gaadi chalana mushkil hai.",roads,PWD,Ward 22 - Palasia,Indore,2026-11-29T13:58:12,in_progress,0
+CMP-0070,Severe road damage and deep potholes across Ward 22 after drainage work.,roads,Municipal Works,Ward 22 - Palasia,Indore,2026-11-29T12:33:19,open,0
+CMP-0036,सुबह से पानी नहीं आया है और टैंकर भी नहीं पहुंचा है।,water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-11-29T12:25:24,closed,0
+CMP-0362,Tap water pressure is extremely low and muddy water is coming.,water,PHED,Ward 3 - Civil Lines,Jabalpur,2026-11-29T11:49:16,open,0
+CMP-0006,"Ward 14 mein pani ki supply 5 din se band hai, turant chalu karwayein.",water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-11-29T10:40:40,open,0
+CMP-0009,सुबह से पानी नहीं आया है और टैंकर भी नहीं पहुंचा है।,water,PHED,Ward 14 - Govindpura,Bhopal,2026-11-29T10:16:01,in_progress,0
+CMP-0115,"Transformer se spark aa raha hai, complaint par action nahi hua.",electricity,DISCOM,Ward 3 - Civil Lines,Jabalpur,2026-11-29T08:38:49,closed,0
+CMP-0022,"Pani nahi aa raha hai 4 din se, pipeline mein supply band hai.",water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-11-29T08:34:00,open,0
+CMP-0034,"पिछले चार दिनों से नल में पानी नहीं आ रहा है, टंकी खाली है।",water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-11-29T08:18:16,open,0
+CMP-0083,"Baarish se sadak par gaddhe aur jalbharav hai, gaadi chalana mushkil hai.",roads,PWD,Ward 22 - Palasia,Indore,2026-11-29T07:47:10,open,0
+CMP-0353,Widow pension status shows approved but bank transfer is pending.,pension,Social Welfare Dept,Ward 8 - Wright Town,Jabalpur,2026-11-29T03:34:44,closed,0
+CMP-0987,Ration card me naam hone ke baad bhi anaj kam diya ja raha hai.,ration,Food & Civil Supplies,Ward 4 - Kolar,Bhopal,2026-11-29T02:17:47,open,0
+CMP-0040,"Pani nahi aa raha hai 4 din se, pipeline mein supply band hai.",water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-11-29T00:08:05,open,0
+CMP-0027,सुबह से पानी नहीं आया है और टैंकर भी नहीं पहुंचा है।,water,PHED,Ward 14 - Govindpura,Bhopal,2026-11-28T23:39:23,closed,0
+CMP-0002,Complete water cut since Monday; no tanker or pipeline supply received.,water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-11-28T21:49:14,open,0
+CMP-0097,Ward 22 ki mukhya sadak toot gayi hai aur bade gaddhe ho gaye hain.,roads,PWD,Ward 22 - Palasia,Indore,2026-11-28T21:43:06,open,0
+CMP-0100,Severe road damage and deep potholes across Ward 22 after drainage work.,roads,Municipal Works,Ward 22 - Palasia,Indore,2026-11-28T18:42:50,open,0
+CMP-0077,Ward 22 ki mukhya sadak toot gayi hai aur bade gaddhe ho gaye hain.,roads,PWD,Ward 22 - Palasia,Indore,2026-11-28T18:31:04,open,0
+CMP-0094,वार्ड 22 की मुख्य सड़क पर बड़े गड्ढे और जलभराव से आवागमन बाधित है।,roads,Municipal Works,Ward 22 - Palasia,Indore,2026-11-28T18:26:57,open,0
+CMP-0081,Main road in Ward 22 is completely broken and flooded with rainwater.,roads,PWD,Ward 22 - Palasia,Indore,2026-11-28T16:11:01,open,0
+CMP-0654,Widow pension status shows approved but bank transfer is pending.,pension,Social Welfare Dept,Ward 8 - Wright Town,Jabalpur,2026-11-28T15:49:33,closed,0
+CMP-0059,वार्ड 22 की मुख्य सड़क पर बड़े गड्ढे और जलभराव से आवागमन बाधित है।,roads,PWD,Ward 22 - Palasia,Indore,2026-11-28T13:44:47,closed,0
+CMP-0035,"पेयजल आपूर्ति पूरी तरह बंद है, कृपया पानी की सप्लाई बहाल करें।",water,PHED,Ward 14 - Govindpura,Bhopal,2026-11-28T12:36:15,open,0
+CMP-0213,Pension portal par approved dikhata hai par paisa nahi aaya.,pension,Social Welfare Dept,Ward 1 - Arera,Bhopal,2026-11-28T11:41:40,in_progress,0
+CMP-0091,Main road in Ward 22 is completely broken and flooded with rainwater.,roads,PWD,Ward 22 - Palasia,Indore,2026-11-28T10:47:26,in_progress,0
+CMP-0226,"Is mahine ka ration abhi tak nahi mila, machine kharab bata rahe hain.",ration,Food & Civil Supplies,Ward 20 - Adhartal,Jabalpur,2026-11-28T10:26:42,closed,0
+CMP-0075,Severe road damage and deep potholes across Ward 22 after drainage work.,roads,PWD,Ward 22 - Palasia,Indore,2026-11-28T10:23:00,open,0
+CMP-0803,Raat ko baar baar light jaati hai aur street light band hai.,electricity,DISCOM,Ward 8 - Wright Town,Jabalpur,2026-11-28T10:11:41,closed,0
+CMP-0721,Old age pension has not been credited for the last three months.,pension,Treasury Pension Cell,Ward 12 - Vijay Nagar,Indore,2026-11-28T08:05:05,open,1
+CMP-0261,सुबह की सप्लाई में पानी बहुत कम दबाव से आ रहा है।,water,Municipal Water Works,Ward 22 - Palasia,Indore,2026-11-28T07:50:15,reopened,1
+CMP-0012,Tap water has completely stopped in our block of the ward.,water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-11-28T06:57:01,open,0
+CMP-0061,Main road in Ward 22 is completely broken and flooded with rainwater.,roads,PWD,Ward 22 - Palasia,Indore,2026-11-28T06:26:09,open,0
+CMP-0944,Monthly wheat and rice quota was not distributed this month.,ration,Food & Civil Supplies,Ward 1 - Arera,Bhopal,2026-11-28T04:51:22,in_progress,1
+CMP-0369,Old age pension has not been credited for the last three months.,pension,Social Welfare Dept,Ward 25 - Rau,Indore,2026-11-28T03:43:19,closed,0
+CMP-0105,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है।,pension,Social Welfare Dept,Ward 7 - TT Nagar,Bhopal,2026-11-28T02:37:15,closed,0
+CMP-0078,"Baarish se sadak par gaddhe aur jalbharav hai, gaadi chalana mushkil hai.",roads,Municipal Works,Ward 22 - Palasia,Indore,2026-11-28T00:23:50,in_progress,0
+CMP-0026,"पेयजल आपूर्ति पूरी तरह बंद है, कृपया पानी की सप्लाई बहाल करें।",water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-11-28T00:07:34,open,0
+CMP-0018,सुबह से पानी नहीं आया है और टैंकर भी नहीं पहुंचा है।,water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-11-27T22:13:17,in_progress,0
+CMP-0225,वोल्टेज बहुत कम ज्यादा हो रहा है जिससे उपकरण खराब हो रहे हैं।,electricity,DISCOM,Ward 3 - Civil Lines,Jabalpur,2026-11-27T22:09:17,closed,0
+CMP-0467,"Vidhwa pension ruki hui hai, office ke chakkar lagane pad rahe hain.",pension,Treasury Pension Cell,Ward 25 - Rau,Indore,2026-11-27T20:43:03,closed,0
+CMP-0138,उचित मूल्य की दुकान समय पर नहीं खुलती और राशन नहीं मिल रहा है।,ration,Food & Civil Supplies,Ward 22 - Palasia,Indore,2026-11-27T18:51:53,in_progress,0
+CMP-0043,"पिछले चार दिनों से नल में पानी नहीं आ रहा है, टंकी खाली है।",water,PHED,Ward 14 - Govindpura,Bhopal,2026-11-27T17:27:51,open,0
+CMP-0064,वार्ड 22 की मुख्य सड़क पर बड़े गड्ढे और जलभराव से आवागमन बाधित है।,roads,Municipal Works,Ward 22 - Palasia,Indore,2026-11-27T13:31:41,open,0
+CMP-0005,"Subah shaam bilkul pani nahi aa raha, tanki sukhi padi hai.",water,PHED,Ward 14 - Govindpura,Bhopal,2026-11-27T12:19:45,open,0
+CMP-0483,Raat ko baar baar light jaati hai aur street light band hai.,electricity,DISCOM,Ward 20 - Adhartal,Jabalpur,2026-11-27T10:54:10,closed,0
+CMP-0243,वार्ड की स्ट्रीट लाइटें एक सप्ताह से बंद पड़ी हैं।,electricity,State Electricity Board,Ward 25 - Rau,Indore,2026-11-27T10:11:43,open,0
+CMP-0448,पेयजल पाइपलाइन में लीकेज के कारण गंदा पानी आ रहा है।,water,Municipal Water Works,Ward 22 - Palasia,Indore,2026-11-27T09:16:24,closed,0
+CMP-0696,"Nal mein ganda pani aa raha hai, supply band hai.",water,PHED,Ward 20 - Adhartal,Jabalpur,2026-11-27T07:10:06,reopened,1
+CMP-0847,Vridhavastha pension 3 mahine se khate mein nahi aayi hai.,pension,Treasury Pension Cell,Ward 4 - Kolar,Bhopal,2026-11-27T06:29:23,closed,0
+CMP-0525,Vridhavastha pension 3 mahine se khate mein nahi aayi hai.,pension,Treasury Pension Cell,Ward 8 - Wright Town,Jabalpur,2026-11-27T05:58:36,closed,0
+CMP-0822,"Nal mein ganda pani aa raha hai, supply band hai.",water,PHED,Ward 1 - Arera,Bhopal,2026-11-27T03:31:24,in_progress,0
+CMP-0849,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है।,ration,Food & Civil Supplies,Ward 14 - Govindpura,Bhopal,2026-11-27T02:38:40,closed,1
+CMP-0056,Main road in Ward 22 is completely broken and flooded with rainwater.,roads,Municipal Works,Ward 22 - Palasia,Indore,2026-11-27T02:10:50,open,0
+CMP-0168,Frequent unscheduled power cuts lasting 5 to 6 hours daily.,electricity,State Electricity Board,Ward 3 - Civil Lines,Jabalpur,2026-11-27T00:26:02,closed,0
+CMP-0706,"Transformer se spark aa raha hai, complaint par action nahi hua.",electricity,DISCOM,Ward 20 - Adhartal,Jabalpur,2026-11-26T21:21:26,closed,0
+CMP-0095,Severe road damage and deep potholes across Ward 22 after drainage work.,roads,PWD,Ward 22 - Palasia,Indore,2026-11-26T18:47:30,in_progress,0
+CMP-0659,Ration card me naam hone ke baad bhi anaj kam diya ja raha hai.,ration,Food & Civil Supplies,Ward 4 - Kolar,Bhopal,2026-11-26T18:36:22,open,0
+CMP-0065,Severe road damage and deep potholes across Ward 22 after drainage work.,roads,PWD,Ward 22 - Palasia,Indore,2026-11-26T13:34:32,open,0
+CMP-0074,वार्ड 22 की मुख्य सड़क पर बड़े गड्ढे और जलभराव से आवागमन बाधित है।,roads,Municipal Works,Ward 22 - Palasia,Indore,2026-11-26T13:03:26,open,0
+CMP-0054,"बिजली की समस्या ठीक हुए बिना ही शिकायत बंद कर दी गई है, फिर से कटौती हो रही है।",electricity,DISCOM,Ward 7 - TT Nagar,Bhopal,2026-11-26T12:31:39,reopened,3
+CMP-0066,Main road in Ward 22 is completely broken and flooded with rainwater.,roads,Municipal Works,Ward 22 - Palasia,Indore,2026-11-26T11:03:42,open,0
+CMP-0129,वोल्टेज बहुत कम ज्यादा हो रहा है जिससे उपकरण खराब हो रहे हैं।,electricity,State Electricity Board,Ward 15 - Garha,Jabalpur,2026-11-26T10:25:18,closed,1
+CMP-0017,"पेयजल आपूर्ति पूरी तरह बंद है, कृपया पानी की सप्लाई बहाल करें।",water,PHED,Ward 14 - Govindpura,Bhopal,2026-11-26T10:16:02,closed,0
+CMP-0439,पिछले तीन दिनों से नल में पानी नहीं आ रहा है।,water,PHED,Ward 14 - Govindpura,Bhopal,2026-11-26T08:22:51,closed,0
+CMP-0092,Ward 22 ki mukhya sadak toot gayi hai aur bade gaddhe ho gaye hain.,roads,Municipal Works,Ward 22 - Palasia,Indore,2026-11-26T06:33:28,open,0
+CMP-0032,"Subah shaam bilkul pani nahi aa raha, tanki sukhi padi hai.",water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-11-26T05:32:34,in_progress,0
+CMP-0041,"Subah shaam bilkul pani nahi aa raha, tanki sukhi padi hai.",water,PHED,Ward 14 - Govindpura,Bhopal,2026-11-26T04:32:08,open,0
+CMP-0983,"Bijli subah se gayi hui hai, transformer kharab hai.",electricity,State Electricity Board,Ward 22 - Palasia,Indore,2026-11-26T04:05:46,closed,0
+CMP-0427,Street lights in the ward have not been working for a week.,electricity,State Electricity Board,Ward 22 - Palasia,Indore,2026-11-26T03:53:26,in_progress,0
+CMP-0224,Monthly wheat and rice quota was not distributed this month.,ration,Food & Civil Supplies,Ward 4 - Kolar,Bhopal,2026-11-26T01:09:49,open,0
+CMP-0042,"Ward 14 mein pani ki supply 5 din se band hai, turant chalu karwayein.",water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-11-25T23:14:30,closed,0
+CMP-0087,Ward 22 ki mukhya sadak toot gayi hai aur bade gaddhe ho gaye hain.,roads,PWD,Ward 22 - Palasia,Indore,2026-11-25T22:25:27,open,0
+CMP-0098,"Baarish se sadak par gaddhe aur jalbharav hai, gaadi chalana mushkil hai.",roads,Municipal Works,Ward 22 - Palasia,Indore,2026-11-25T22:06:23,open,0
+CMP-0060,Severe road damage and deep potholes across Ward 22 after drainage work.,roads,Municipal Works,Ward 22 - Palasia,Indore,2026-11-25T19:53:39,open,0
+CMP-0071,Main road in Ward 22 is completely broken and flooded with rainwater.,roads,PWD,Ward 22 - Palasia,Indore,2026-11-25T19:33:28,closed,0
+CMP-0069,वार्ड 22 की मुख्य सड़क पर बड़े गड्ढे और जलभराव से आवागमन बाधित है।,roads,PWD,Ward 22 - Palasia,Indore,2026-11-25T19:26:48,in_progress,0
+CMP-0454,Drinking water pipeline is leaking heavily near the main crossing.,water,Municipal Water Works,Ward 8 - Wright Town,Jabalpur,2026-11-25T18:53:47,closed,0
+CMP-0201,Frequent unscheduled power cuts lasting 5 to 6 hours daily.,electricity,State Electricity Board,Ward 15 - Garha,Jabalpur,2026-11-25T16:36:41,closed,0
+CMP-0559,Ration dukaan samay par nahi khulti aur gehu chawal nahi mila. Call 9800056548 for update.,ration,Food & Civil Supplies,Ward 4 - Kolar,Bhopal,2026-11-25T16:13:05,closed,0
+CMP-0522,Voltage fluctuation is damaging household appliances.,electricity,DISCOM,Ward 12 - Vijay Nagar,Indore,2026-11-25T15:58:44,reopened,1
+CMP-0597,पेयजल पाइपलाइन में लीकेज के कारण गंदा पानी आ रहा है।,water,Municipal Water Works,Ward 12 - Vijay Nagar,Indore,2026-11-25T15:06:57,closed,0
+CMP-0357,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है।,ration,Food & Civil Supplies,Ward 25 - Rau,Indore,2026-11-25T14:31:53,in_progress,0
+CMP-0062,Ward 22 ki mukhya sadak toot gayi hai aur bade gaddhe ho gaye hain.,roads,Municipal Works,Ward 22 - Palasia,Indore,2026-11-25T14:09:27,closed,0
+CMP-0210,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है।,ration,Food & Civil Supplies,Ward 15 - Garha,Jabalpur,2026-11-25T13:56:10,closed,0
+CMP-0167,Vridhavastha pension 3 mahine se khate mein nahi aayi hai.,pension,Treasury Pension Cell,Ward 20 - Adhartal,Jabalpur,2026-11-25T13:37:52,open,0
+CMP-0422,पेयजल पाइपलाइन में लीकेज के कारण गंदा पानी आ रहा है। Call 9800030707 for update.,water,Municipal Water Works,Ward 1 - Arera,Bhopal,2026-11-25T13:08:23,closed,1
+CMP-0919,Frequent unscheduled power cuts lasting 5 to 6 hours daily.,electricity,State Electricity Board,Ward 1 - Arera,Bhopal,2026-11-25T13:05:55,open,1
+CMP-0471,"Bijli subah se gayi hui hai, transformer kharab hai.",electricity,DISCOM,Ward 7 - TT Nagar,Bhopal,2026-11-25T12:20:02,open,1
+CMP-0025,"पिछले चार दिनों से नल में पानी नहीं आ रहा है, टंकी खाली है।",water,PHED,Ward 14 - Govindpura,Bhopal,2026-11-25T11:35:29,open,0
+CMP-0001,"No water supply in Ward 14 for the last four days, overhead tank is empty.",water,PHED,Ward 14 - Govindpura,Bhopal,2026-11-25T10:44:17,open,0
+CMP-0090,Severe road damage and deep potholes across Ward 22 after drainage work.,roads,Municipal Works,Ward 22 - Palasia,Indore,2026-11-25T10:35:14,open,0
+CMP-0401,सुबह की सप्लाई में पानी बहुत कम दबाव से आ रहा है।,water,Municipal Water Works,Ward 8 - Wright Town,Jabalpur,2026-11-25T10:00:16,closed,0
+CMP-0411,"Bijli subah se gayi hui hai, transformer kharab hai.",electricity,DISCOM,Ward 22 - Palasia,Indore,2026-11-25T09:02:52,closed,0
+CMP-0028,"No water supply in Ward 14 for the last four days, overhead tank is empty.",water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-11-25T08:46:31,in_progress,0
+CMP-0241,Raat ko baar baar light jaati hai aur street light band hai.,electricity,DISCOM,Ward 14 - Govindpura,Bhopal,2026-11-25T08:29:20,open,0
+CMP-0008,"पेयजल आपूर्ति पूरी तरह बंद है, कृपया पानी की सप्लाई बहाल करें।",water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-11-25T08:21:13,open,0
+CMP-0782,Street lights in the ward have not been working for a week.,electricity,DISCOM,Ward 3 - Civil Lines,Jabalpur,2026-11-25T08:18:18,in_progress,0
+CMP-0380,Widow pension status shows approved but bank transfer is pending.,pension,Social Welfare Dept,Ward 22 - Palasia,Indore,2026-11-25T07:47:08,open,0
+CMP-0038,Complete water cut since Monday; no tanker or pipeline supply received.,water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-11-25T07:05:14,open,0
+CMP-0846,Fair price shop is closed during working hours and ration is delayed.,ration,Food & Civil Supplies,Ward 1 - Arera,Bhopal,2026-11-25T06:09:40,closed,0
+CMP-0914,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है।,ration,Food & Civil Supplies,Ward 15 - Garha,Jabalpur,2026-11-25T05:04:47,closed,0
+CMP-0096,Main road in Ward 22 is completely broken and flooded with rainwater.,roads,Municipal Works,Ward 22 - Palasia,Indore,2026-11-25T02:59:51,open,0
+CMP-0948,"Bijli subah se gayi hui hai, transformer kharab hai.",electricity,State Electricity Board,Ward 7 - TT Nagar,Bhopal,2026-11-25T02:42:55,closed,0
+CMP-0080,Severe road damage and deep potholes across Ward 22 after drainage work.,roads,Municipal Works,Ward 22 - Palasia,Indore,2026-11-25T01:17:03,in_progress,0
+CMP-0457,Street lights in the ward have not been working for a week.,electricity,State Electricity Board,Ward 8 - Wright Town,Jabalpur,2026-11-24T23:36:23,closed,0
+CMP-0021,Tap water has completely stopped in our block of the ward.,water,PHED,Ward 14 - Govindpura,Bhopal,2026-11-24T19:53:06,open,0
+CMP-0501,Disability pension stopped suddenly without any notice.,pension,Social Welfare Dept,Ward 22 - Palasia,Indore,2026-11-24T18:30:01,reopened,1
+CMP-0217,Monthly wheat and rice quota was not distributed this month.,ration,Food & Civil Supplies,Ward 3 - Civil Lines,Jabalpur,2026-11-24T16:52:20,closed,0
+CMP-0387,Ration dukaan samay par nahi khulti aur gehu chawal nahi mila.,ration,Food & Civil Supplies,Ward 19 - Rajwada,Indore,2026-11-24T16:31:44,open,0
+CMP-0170,"Bijli subah se gayi hui hai, transformer kharab hai.",electricity,State Electricity Board,Ward 22 - Palasia,Indore,2026-11-24T15:14:58,in_progress,0
+CMP-0640,Tap water pressure is extremely low and muddy water is coming.,water,PHED,Ward 25 - Rau,Indore,2026-11-24T13:06:04,open,0
+CMP-0999,Biometric POS machine at ration shop is failing repeatedly.,ration,Food & Civil Supplies,Ward 1 - Arera,Bhopal,2026-11-24T12:49:36,reopened,1
+CMP-0003,Tap water has completely stopped in our block of the ward.,water,PHED,Ward 14 - Govindpura,Bhopal,2026-11-24T12:36:43,in_progress,0
+CMP-0404,"Transformer se spark aa raha hai, complaint par action nahi hua.",electricity,State Electricity Board,Ward 12 - Vijay Nagar,Indore,2026-11-24T12:07:15,closed,0
+CMP-0106,"Bijli subah se gayi hui hai, transformer kharab hai.",electricity,DISCOM,Ward 22 - Palasia,Indore,2026-11-24T07:53:26,open,0
+CMP-0293,"Vidhwa pension ruki hui hai, office ke chakkar lagane pad rahe hain.",pension,Social Welfare Dept,Ward 12 - Vijay Nagar,Indore,2026-11-24T00:16:56,closed,0
+CMP-0047,Complete water cut since Monday; no tanker or pipeline supply received.,water,PHED,Ward 14 - Govindpura,Bhopal,2026-11-23T23:56:00,open,0
+CMP-0146,Street lights in the ward have not been working for a week.,electricity,DISCOM,Ward 14 - Govindpura,Bhopal,2026-11-23T22:46:09,closed,0
+CMP-0851,Frequent unscheduled power cuts lasting 5 to 6 hours daily.,electricity,DISCOM,Ward 19 - Rajwada,Indore,2026-11-23T21:20:33,in_progress,0
+CMP-0011,Complete water cut since Monday; no tanker or pipeline supply received.,water,PHED,Ward 14 - Govindpura,Bhopal,2026-11-23T20:48:02,in_progress,0
+CMP-0016,"पिछले चार दिनों से नल में पानी नहीं आ रहा है, टंकी खाली है।",water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-11-23T20:30:08,in_progress,0
+CMP-0010,"No water supply in Ward 14 for the last four days, overhead tank is empty.",water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-11-23T19:58:38,open,0
+CMP-0288,Monthly wheat and rice quota was not distributed this month.,ration,Food & Civil Supplies,Ward 3 - Civil Lines,Jabalpur,2026-11-23T17:39:24,reopened,1
+CMP-0019,"No water supply in Ward 14 for the last four days, overhead tank is empty.",water,PHED,Ward 14 - Govindpura,Bhopal,2026-11-23T15:25:23,in_progress,0
+CMP-0133,पेयजल पाइपलाइन में लीकेज के कारण गंदा पानी आ रहा है।,water,Municipal Water Works,Ward 25 - Rau,Indore,2026-11-23T12:31:09,reopened,1
+CMP-0033,"Ward 14 mein pani ki supply 5 din se band hai, turant chalu karwayein.",water,PHED,Ward 14 - Govindpura,Bhopal,2026-11-23T12:21:26,in_progress,0
+CMP-0959,Biometric POS machine at ration shop is failing repeatedly.,ration,Food & Civil Supplies,Ward 20 - Adhartal,Jabalpur,2026-11-23T12:16:24,in_progress,0
+CMP-0015,"Ward 14 mein pani ki supply 5 din se band hai, turant chalu karwayein.",water,PHED,Ward 14 - Govindpura,Bhopal,2026-11-23T11:17:55,in_progress,0
+CMP-0653,राशन दुकान की ई-पॉस मशीन बार-बार खराब हो रही है।,ration,Food & Civil Supplies,Ward 25 - Rau,Indore,2026-11-23T10:53:17,in_progress,0
+CMP-0894,Biometric POS machine at ration shop is failing repeatedly.,ration,Food & Civil Supplies,Ward 20 - Adhartal,Jabalpur,2026-11-23T09:24:40,closed,1
+CMP-0020,Complete water cut since Monday; no tanker or pipeline supply received.,water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-11-23T08:03:29,in_progress,0
+CMP-0314,"Pani nahi aa raha hai subah se, tankar bhi nahi aaya.",water,Municipal Water Works,Ward 20 - Adhartal,Jabalpur,2026-11-23T05:41:19,closed,0
+CMP-0037,"No water supply in Ward 14 for the last four days, overhead tank is empty.",water,PHED,Ward 14 - Govindpura,Bhopal,2026-11-23T04:42:56,open,0
+CMP-0382,"Is mahine ka ration abhi tak nahi mila, machine kharab bata rahe hain.",ration,Food & Civil Supplies,Ward 7 - TT Nagar,Bhopal,2026-11-23T04:35:52,closed,0
+CMP-0208,Fair price shop is closed during working hours and ration is delayed.,ration,Food & Civil Supplies,Ward 4 - Kolar,Bhopal,2026-11-23T03:14:54,closed,0
+CMP-0374,Monthly wheat and rice quota was not distributed this month.,ration,Food & Civil Supplies,Ward 20 - Adhartal,Jabalpur,2026-11-23T02:59:55,closed,0
+CMP-0004,"Pani nahi aa raha hai 4 din se, pipeline mein supply band hai.",water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-11-23T01:06:38,open,0
+CMP-0833,No water supply in our ward for the past three days.,water,PHED,Ward 20 - Adhartal,Jabalpur,2026-11-23T00:38:13,closed,0
+CMP-0821,उचित मूल्य की दुकान समय पर नहीं खुलती और राशन नहीं मिल रहा है।,ration,Food & Civil Supplies,Ward 4 - Kolar,Bhopal,2026-11-22T21:21:03,in_progress,0
+CMP-0039,Tap water has completely stopped in our block of the ward.,water,PHED,Ward 14 - Govindpura,Bhopal,2026-11-22T20:00:38,open,0
+CMP-0571,No water supply in our ward for the past three days.,water,PHED,Ward 22 - Palasia,Indore,2026-11-22T19:15:25,reopened,1
+CMP-0879,विधवा पेंशन बिना किसी सूचना के रोक दी गई है।,pension,Social Welfare Dept,Ward 15 - Garha,Jabalpur,2026-11-22T16:43:38,open,1
+CMP-0260,उचित मूल्य की दुकान समय पर नहीं खुलती और राशन नहीं मिल रहा है।,ration,Food & Civil Supplies,Ward 3 - Civil Lines,Jabalpur,2026-11-22T16:20:43,in_progress,0
+CMP-0918,विधवा पेंशन बिना किसी सूचना के रोक दी गई है।,pension,Treasury Pension Cell,Ward 12 - Vijay Nagar,Indore,2026-11-22T16:18:31,closed,0
+CMP-0499,Raat ko baar baar light jaati hai aur street light band hai.,electricity,DISCOM,Ward 15 - Garha,Jabalpur,2026-11-22T15:34:58,closed,0
+CMP-0989,Biometric POS machine at ration shop is failing repeatedly.,ration,Food & Civil Supplies,Ward 12 - Vijay Nagar,Indore,2026-11-22T14:32:02,in_progress,0
+CMP-0722,मुख्य सड़क पर बड़े गड्ढे हो गए हैं जिससे दुर्घटना का खतरा है।,roads,Municipal Works,Ward 4 - Kolar,Bhopal,2026-11-22T12:43:03,closed,0
+CMP-0013,"Pani nahi aa raha hai 4 din se, pipeline mein supply band hai.",water,PHED,Ward 14 - Govindpura,Bhopal,2026-11-22T10:16:58,open,0
+CMP-0476,Dug-up road for cable work has not been repaired for a month.,roads,Municipal Works,Ward 1 - Arera,Bhopal,2026-11-22T09:10:48,reopened,1
+CMP-0333,"Transformer se spark aa raha hai, complaint par action nahi hua.",electricity,State Electricity Board,Ward 25 - Rau,Indore,2026-11-22T07:56:25,open,0
+CMP-0050,"Subah shaam bilkul pani nahi aa raha, tanki sukhi padi hai.",water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-11-22T07:07:17,closed,0
+CMP-0031,"Pani nahi aa raha hai 4 din se, pipeline mein supply band hai.",water,PHED,Ward 14 - Govindpura,Bhopal,2026-11-22T02:54:58,in_progress,0
+CMP-0049,"Pani nahi aa raha hai 4 din se, pipeline mein supply band hai.",water,PHED,Ward 14 - Govindpura,Bhopal,2026-11-22T01:24:42,open,0
+CMP-0262,Road surface is broken and waterlogged after light rain.,roads,Municipal Works,Ward 14 - Govindpura,Bhopal,2026-11-22T01:20:57,in_progress,0
+CMP-0044,"पेयजल आपूर्ति पूरी तरह बंद है, कृपया पानी की सप्लाई बहाल करें।",water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-11-22T01:05:20,open,0
+CMP-0549,Dug-up road for cable work has not been repaired for a month.,roads,Municipal Works,Ward 8 - Wright Town,Jabalpur,2026-11-22T00:33:53,closed,0
+CMP-0767,मुख्य सड़क पर बड़े गड्ढे हो गए हैं जिससे दुर्घटना का खतरा है।,roads,PWD,Ward 20 - Adhartal,Jabalpur,2026-11-21T21:03:19,closed,0
+CMP-0615,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है। Reply on parmerhemangini@example.com.,pension,Social Welfare Dept,Ward 8 - Wright Town,Jabalpur,2026-11-21T20:30:05,closed,0
+CMP-0671,उचित मूल्य की दुकान समय पर नहीं खुलती और राशन नहीं मिल रहा है।,ration,Food & Civil Supplies,Ward 14 - Govindpura,Bhopal,2026-11-21T17:25:09,closed,0
+CMP-0975,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है।,ration,Food & Civil Supplies,Ward 12 - Vijay Nagar,Indore,2026-11-21T17:00:30,closed,0
+CMP-0735,Ration dukaan samay par nahi khulti aur gehu chawal nahi mila. Reply on janaki93@example.com.,ration,Food & Civil Supplies,Ward 7 - TT Nagar,Bhopal,2026-11-21T16:40:30,reopened,1
+CMP-0868,Tap water pressure is extremely low and muddy water is coming.,water,Municipal Water Works,Ward 4 - Kolar,Bhopal,2026-11-21T15:15:50,closed,0
+CMP-0612,Street lights in the ward have not been working for a week.,electricity,State Electricity Board,Ward 25 - Rau,Indore,2026-11-21T14:03:18,closed,0
+CMP-0606,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है।,pension,Social Welfare Dept,Ward 15 - Garha,Jabalpur,2026-11-21T13:42:46,closed,1
+CMP-0699,Biometric POS machine at ration shop is failing repeatedly.,ration,Food & Civil Supplies,Ward 4 - Kolar,Bhopal,2026-11-21T12:19:19,open,0
+CMP-0662,Tap water pressure is extremely low and muddy water is coming.,water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-11-21T12:10:35,closed,0
+CMP-0408,Fair price shop is closed during working hours and ration is delayed.,ration,Food & Civil Supplies,Ward 25 - Rau,Indore,2026-11-21T11:40:56,closed,0
+CMP-0661,Fair price shop is closed during working hours and ration is delayed.,ration,Food & Civil Supplies,Ward 22 - Palasia,Indore,2026-11-21T11:35:21,open,1
+CMP-0809,पिछले तीन दिनों से नल में पानी नहीं आ रहा है।,water,Municipal Water Works,Ward 1 - Arera,Bhopal,2026-11-21T11:10:58,open,0
+CMP-0174,Dug-up road for cable work has not been repaired for a month.,roads,Municipal Works,Ward 8 - Wright Town,Jabalpur,2026-11-21T10:19:06,in_progress,0
+CMP-0409,विधवा पेंशन बिना किसी सूचना के रोक दी गई है।,pension,Treasury Pension Cell,Ward 12 - Vijay Nagar,Indore,2026-11-21T10:18:23,closed,0
+CMP-0361,Ration card me naam hone ke baad bhi anaj kam diya ja raha hai.,ration,Food & Civil Supplies,Ward 25 - Rau,Indore,2026-11-21T10:16:15,closed,0
+CMP-0294,Pension portal par approved dikhata hai par paisa nahi aaya.,pension,Social Welfare Dept,Ward 7 - TT Nagar,Bhopal,2026-11-21T05:59:54,in_progress,0
+CMP-0403,"Is mahine ka ration abhi tak nahi mila, machine kharab bata rahe hain.",ration,Food & Civil Supplies,Ward 8 - Wright Town,Jabalpur,2026-11-21T04:05:16,open,0
+CMP-0285,पेयजल पाइपलाइन में लीकेज के कारण गंदा पानी आ रहा है।,water,Municipal Water Works,Ward 25 - Rau,Indore,2026-11-21T03:54:08,open,0
+CMP-0793,Voltage fluctuation is damaging household appliances.,electricity,State Electricity Board,Ward 15 - Garha,Jabalpur,2026-11-21T02:49:01,in_progress,0
+CMP-0610,पिछले तीन महीने से वृद्धावस्था पेंशन खाते में नहीं आई है।,pension,Social Welfare Dept,Ward 8 - Wright Town,Jabalpur,2026-11-21T02:11:01,closed,0
+CMP-0398,Voltage fluctuation is damaging household appliances.,electricity,State Electricity Board,Ward 3 - Civil Lines,Jabalpur,2026-11-21T01:18:53,reopened,1
+CMP-0805,Drinking water pipeline is leaking heavily near the main crossing.,water,Municipal Water Works,Ward 8 - Wright Town,Jabalpur,2026-11-21T01:05:00,in_progress,0
+CMP-0990,Road surface is broken and waterlogged after light rain.,roads,PWD,Ward 8 - Wright Town,Jabalpur,2026-11-21T00:57:45,closed,0
+CMP-0265,मुख्य सड़क पर बड़े गड्ढे हो गए हैं जिससे दुर्घटना का खतरा है।,roads,Municipal Works,Ward 4 - Kolar,Bhopal,2026-11-21T00:56:10,closed,0
+CMP-0637,सुबह की सप्लाई में पानी बहुत कम दबाव से आ रहा है।,water,PHED,Ward 12 - Vijay Nagar,Indore,2026-11-21T00:28:38,closed,0
+CMP-0152,वोल्टेज बहुत कम ज्यादा हो रहा है जिससे उपकरण खराब हो रहे हैं।,electricity,State Electricity Board,Ward 22 - Palasia,Indore,2026-11-20T22:53:24,open,1
+CMP-0777,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है।,ration,Food & Civil Supplies,Ward 22 - Palasia,Indore,2026-11-20T18:47:31,closed,0
+CMP-0978,Widow pension status shows approved but bank transfer is pending.,pension,Treasury Pension Cell,Ward 8 - Wright Town,Jabalpur,2026-11-20T16:30:30,open,0
+CMP-0806,वोल्टेज बहुत कम ज्यादा हो रहा है जिससे उपकरण खराब हो रहे हैं।,electricity,State Electricity Board,Ward 25 - Rau,Indore,2026-11-20T16:09:44,reopened,1
+CMP-0960,उचित मूल्य की दुकान समय पर नहीं खुलती और राशन नहीं मिल रहा है।,ration,Food & Civil Supplies,Ward 19 - Rajwada,Indore,2026-11-20T14:36:25,closed,0
+CMP-0994,Raat ko baar baar light jaati hai aur street light band hai.,electricity,DISCOM,Ward 14 - Govindpura,Bhopal,2026-11-20T10:00:05,closed,0
+CMP-0405,राशन दुकान की ई-पॉस मशीन बार-बार खराब हो रही है।,ration,Food & Civil Supplies,Ward 22 - Palasia,Indore,2026-11-20T09:02:31,open,0
+CMP-0888,पिछले कई दिनों से बिजली की अघोषित कटौती हो रही है।,electricity,State Electricity Board,Ward 14 - Govindpura,Bhopal,2026-11-20T08:40:41,closed,0
+CMP-0325,"Is mahine ka ration abhi tak nahi mila, machine kharab bata rahe hain.",ration,Food & Civil Supplies,Ward 25 - Rau,Indore,2026-11-20T08:14:19,closed,0
+CMP-0870,No water supply in our ward for the past three days.,water,PHED,Ward 12 - Vijay Nagar,Indore,2026-11-20T04:16:48,in_progress,0
+CMP-0829,Fair price shop is closed during working hours and ration is delayed.,ration,Food & Civil Supplies,Ward 20 - Adhartal,Jabalpur,2026-11-20T03:41:55,closed,0
+CMP-0997,Frequent unscheduled power cuts lasting 5 to 6 hours daily.,electricity,DISCOM,Ward 1 - Arera,Bhopal,2026-11-20T01:46:21,in_progress,0
+CMP-0633,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है।,pension,Social Welfare Dept,Ward 12 - Vijay Nagar,Indore,2026-11-19T20:05:33,open,0
+CMP-0407,उचित मूल्य की दुकान समय पर नहीं खुलती और राशन नहीं मिल रहा है।,ration,Food & Civil Supplies,Ward 7 - TT Nagar,Bhopal,2026-11-19T19:32:32,closed,0
+CMP-0119,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है।,ration,Food & Civil Supplies,Ward 14 - Govindpura,Bhopal,2026-11-19T13:08:33,closed,0
+CMP-0491,Old age pension has not been credited for the last three months.,pension,Treasury Pension Cell,Ward 25 - Rau,Indore,2026-11-19T12:59:44,reopened,1
+CMP-0773,Raat ko baar baar light jaati hai aur street light band hai.,electricity,State Electricity Board,Ward 19 - Rajwada,Indore,2026-11-19T11:43:39,in_progress,0
+CMP-0939,पेयजल पाइपलाइन में लीकेज के कारण गंदा पानी आ रहा है।,water,PHED,Ward 3 - Civil Lines,Jabalpur,2026-11-19T11:35:39,open,0
+CMP-0449,"Nal mein ganda pani aa raha hai, supply band hai.",water,PHED,Ward 19 - Rajwada,Indore,2026-11-19T11:33:39,closed,0
+CMP-0760,"Nal mein ganda pani aa raha hai, supply band hai.",water,PHED,Ward 15 - Garha,Jabalpur,2026-11-19T10:49:04,closed,0
+CMP-0964,Raat ko baar baar light jaati hai aur street light band hai.,electricity,State Electricity Board,Ward 20 - Adhartal,Jabalpur,2026-11-19T07:59:53,closed,0
+CMP-0719,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है।,pension,Treasury Pension Cell,Ward 14 - Govindpura,Bhopal,2026-11-19T07:03:12,open,1
+CMP-0234,"Pani nahi aa raha hai subah se, tankar bhi nahi aaya.",water,Municipal Water Works,Ward 1 - Arera,Bhopal,2026-11-19T06:09:29,closed,0
+CMP-0431,खुदाई के बाद सड़क की मरम्मत नहीं की गई है।,roads,Municipal Works,Ward 15 - Garha,Jabalpur,2026-11-19T03:23:06,in_progress,0
+CMP-0247,Dug-up road for cable work has not been repaired for a month. Reply on udantdewan@example.com.,roads,Municipal Works,Ward 20 - Adhartal,Jabalpur,2026-11-19T03:17:05,reopened,1
+CMP-0929,Road surface is broken and waterlogged after light rain.,roads,PWD,Ward 8 - Wright Town,Jabalpur,2026-11-19T02:31:12,closed,0
+CMP-0886,पेयजल पाइपलाइन में लीकेज के कारण गंदा पानी आ रहा है।,water,Municipal Water Works,Ward 7 - TT Nagar,Bhopal,2026-11-19T01:19:07,closed,1
+CMP-0388,"Is mahine ka ration abhi tak nahi mila, machine kharab bata rahe hain.",ration,Food & Civil Supplies,Ward 20 - Adhartal,Jabalpur,2026-11-18T22:38:01,in_progress,0
+CMP-0568,Raat ko baar baar light jaati hai aur street light band hai.,electricity,DISCOM,Ward 14 - Govindpura,Bhopal,2026-11-18T22:32:28,reopened,1
+CMP-0523,Sadak khudi padi hai aur mitti se dhool ud rahi hai.,roads,Municipal Works,Ward 15 - Garha,Jabalpur,2026-11-18T21:04:52,closed,0
+CMP-0953,"Main road par bade gaddhe hain, chalna mushkil ho gaya hai.",roads,PWD,Ward 12 - Vijay Nagar,Indore,2026-11-18T19:53:42,in_progress,0
+CMP-0906,"Baarish ke baad sadak par pani bhar jata hai, repair nahi hui.",roads,Municipal Works,Ward 1 - Arera,Bhopal,2026-11-18T19:14:05,closed,0
+CMP-0910,Ration dukaan samay par nahi khulti aur gehu chawal nahi mila.,ration,Food & Civil Supplies,Ward 22 - Palasia,Indore,2026-11-18T15:58:22,closed,0
+CMP-0629,पिछले कई दिनों से बिजली की अघोषित कटौती हो रही है।,electricity,DISCOM,Ward 4 - Kolar,Bhopal,2026-11-18T15:42:27,closed,1
+CMP-0965,Raat ko baar baar light jaati hai aur street light band hai.,electricity,DISCOM,Ward 8 - Wright Town,Jabalpur,2026-11-18T14:06:41,closed,0
+CMP-0985,Sadak khudi padi hai aur mitti se dhool ud rahi hai.,roads,Municipal Works,Ward 15 - Garha,Jabalpur,2026-11-18T12:34:49,closed,0
+CMP-0749,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है।,ration,Food & Civil Supplies,Ward 14 - Govindpura,Bhopal,2026-11-18T12:13:44,closed,0
+CMP-0338,Tap water pressure is extremely low and muddy water is coming.,water,Municipal Water Works,Ward 20 - Adhartal,Jabalpur,2026-11-18T10:44:58,open,0
+CMP-0815,"Is mahine ka ration abhi tak nahi mila, machine kharab bata rahe hain.",ration,Food & Civil Supplies,Ward 19 - Rajwada,Indore,2026-11-18T08:34:04,closed,0
+CMP-0852,Raat ko baar baar light jaati hai aur street light band hai.,electricity,DISCOM,Ward 19 - Rajwada,Indore,2026-11-18T07:56:18,open,0
+CMP-0581,"Pani nahi aa raha hai subah se, tankar bhi nahi aaya.",water,Municipal Water Works,Ward 19 - Rajwada,Indore,2026-11-18T06:00:08,closed,0
+CMP-0479,Disability pension stopped suddenly without any notice.,pension,Treasury Pension Cell,Ward 19 - Rajwada,Indore,2026-11-18T03:03:57,closed,0
+CMP-0393,Road surface is broken and waterlogged after light rain.,roads,PWD,Ward 12 - Vijay Nagar,Indore,2026-11-18T00:18:31,closed,0
+CMP-0825,पिछले तीन दिनों से नल में पानी नहीं आ रहा है।,water,Municipal Water Works,Ward 3 - Civil Lines,Jabalpur,2026-11-17T23:18:28,closed,0
+CMP-0122,मुख्य सड़क पर बड़े गड्ढे हो गए हैं जिससे दुर्घटना का खतरा है।,roads,Municipal Works,Ward 1 - Arera,Bhopal,2026-11-17T21:14:28,closed,1
+CMP-0311,Old age pension has not been credited for the last three months.,pension,Social Welfare Dept,Ward 8 - Wright Town,Jabalpur,2026-11-17T20:51:54,closed,0
+CMP-0376,राशन दुकान की ई-पॉस मशीन बार-बार खराब हो रही है।,ration,Food & Civil Supplies,Ward 25 - Rau,Indore,2026-11-17T20:00:29,closed,0
+CMP-0534,Biometric POS machine at ration shop is failing repeatedly.,ration,Food & Civil Supplies,Ward 1 - Arera,Bhopal,2026-11-17T19:36:18,open,0
+CMP-0664,"Is mahine ka ration abhi tak nahi mila, machine kharab bata rahe hain.",ration,Food & Civil Supplies,Ward 12 - Vijay Nagar,Indore,2026-11-17T18:15:17,closed,0
+CMP-0137,Voltage fluctuation is damaging household appliances.,electricity,DISCOM,Ward 7 - TT Nagar,Bhopal,2026-11-17T15:30:39,closed,0
+CMP-0546,मुख्य सड़क पर बड़े गड्ढे हो गए हैं जिससे दुर्घटना का खतरा है।,roads,Municipal Works,Ward 7 - TT Nagar,Bhopal,2026-11-17T14:27:54,in_progress,0
+CMP-0761,Sadak khudi padi hai aur mitti se dhool ud rahi hai.,roads,PWD,Ward 1 - Arera,Bhopal,2026-11-17T14:27:33,in_progress,0
+CMP-0596,Deep potholes on the main ward road are causing accidents.,roads,Municipal Works,Ward 14 - Govindpura,Bhopal,2026-11-17T13:28:42,open,0
+CMP-0685,वोल्टेज बहुत कम ज्यादा हो रहा है जिससे उपकरण खराब हो रहे हैं।,electricity,State Electricity Board,Ward 25 - Rau,Indore,2026-11-17T13:28:33,in_progress,0
+CMP-0916,उचित मूल्य की दुकान समय पर नहीं खुलती और राशन नहीं मिल रहा है।,ration,Food & Civil Supplies,Ward 4 - Kolar,Bhopal,2026-11-17T13:11:42,open,0
+CMP-0053,"Bijli phir chali gayi, complaint bina fix kiye close kar di gayi.",electricity,DISCOM,Ward 7 - TT Nagar,Bhopal,2026-11-17T12:31:39,closed,1
+CMP-0541,Fair price shop is closed during working hours and ration is delayed.,ration,Food & Civil Supplies,Ward 19 - Rajwada,Indore,2026-11-17T10:50:23,in_progress,0
+CMP-0198,Ration card me naam hone ke baad bhi anaj kam diya ja raha hai.,ration,Food & Civil Supplies,Ward 4 - Kolar,Bhopal,2026-11-17T06:57:04,closed,0
+CMP-0864,Street lights in the ward have not been working for a week.,electricity,DISCOM,Ward 19 - Rajwada,Indore,2026-11-17T04:53:47,open,0
+CMP-0952,"Main road par bade gaddhe hain, chalna mushkil ho gaya hai.",roads,Municipal Works,Ward 15 - Garha,Jabalpur,2026-11-17T04:12:15,closed,1
+CMP-0344,Widow pension status shows approved but bank transfer is pending.,pension,Social Welfare Dept,Ward 1 - Arera,Bhopal,2026-11-17T01:58:04,closed,0
+CMP-0156,पिछले कई दिनों से बिजली की अघोषित कटौती हो रही है।,electricity,DISCOM,Ward 4 - Kolar,Bhopal,2026-11-17T00:58:29,open,0
+CMP-0299,Tap water pressure is extremely low and muddy water is coming.,water,PHED,Ward 19 - Rajwada,Indore,2026-11-17T00:25:29,closed,0
+CMP-0998,वोल्टेज बहुत कम ज्यादा हो रहा है जिससे उपकरण खराब हो रहे हैं।,electricity,State Electricity Board,Ward 15 - Garha,Jabalpur,2026-11-17T00:21:50,open,0
+CMP-0714,"Vidhwa pension ruki hui hai, office ke chakkar lagane pad rahe hain.",pension,Treasury Pension Cell,Ward 14 - Govindpura,Bhopal,2026-11-16T23:35:37,open,0
+CMP-0531,मुख्य सड़क पर बड़े गड्ढे हो गए हैं जिससे दुर्घटना का खतरा है।,roads,Municipal Works,Ward 12 - Vijay Nagar,Indore,2026-11-16T19:37:18,closed,0
+CMP-0800,Widow pension status shows approved but bank transfer is pending.,pension,Treasury Pension Cell,Ward 4 - Kolar,Bhopal,2026-11-16T19:23:39,open,1
+CMP-0724,सुबह की सप्लाई में पानी बहुत कम दबाव से आ रहा है।,water,Municipal Water Works,Ward 1 - Arera,Bhopal,2026-11-16T16:16:58,closed,0
+CMP-0971,Sadak khudi padi hai aur mitti se dhool ud rahi hai.,roads,Municipal Works,Ward 25 - Rau,Indore,2026-11-16T15:53:30,closed,0
+CMP-0434,मुख्य सड़क पर बड़े गड्ढे हो गए हैं जिससे दुर्घटना का खतरा है।,roads,PWD,Ward 19 - Rajwada,Indore,2026-11-16T15:48:46,open,1
+CMP-0678,पेयजल पाइपलाइन में लीकेज के कारण गंदा पानी आ रहा है।,water,PHED,Ward 20 - Adhartal,Jabalpur,2026-11-16T14:01:18,closed,0
+CMP-0509,वार्ड की स्ट्रीट लाइटें एक सप्ताह से बंद पड़ी हैं।,electricity,State Electricity Board,Ward 1 - Arera,Bhopal,2026-11-16T13:15:41,open,0
+CMP-0269,Fair price shop is closed during working hours and ration is delayed.,ration,Food & Civil Supplies,Ward 19 - Rajwada,Indore,2026-11-16T07:16:16,closed,0
+CMP-0264,Drinking water pipeline is leaking heavily near the main crossing.,water,Municipal Water Works,Ward 1 - Arera,Bhopal,2026-11-16T03:59:49,closed,0
+CMP-0775,"Baarish ke baad sadak par pani bhar jata hai, repair nahi hui.",roads,PWD,Ward 12 - Vijay Nagar,Indore,2026-11-16T03:51:52,closed,0
+CMP-0584,"Nal mein ganda pani aa raha hai, supply band hai. Reply on harsh16@example.com.",water,Municipal Water Works,Ward 22 - Palasia,Indore,2026-11-16T03:02:13,closed,0
+CMP-0135,Ration dukaan samay par nahi khulti aur gehu chawal nahi mila.,ration,Food & Civil Supplies,Ward 25 - Rau,Indore,2026-11-15T23:17:30,open,0
+CMP-0441,Pension portal par approved dikhata hai par paisa nahi aaya.,pension,Treasury Pension Cell,Ward 20 - Adhartal,Jabalpur,2026-11-15T23:12:42,open,0
+CMP-0751,Deep potholes on the main ward road are causing accidents.,roads,Municipal Works,Ward 1 - Arera,Bhopal,2026-11-15T23:06:00,closed,0
+CMP-0875,Voltage fluctuation is damaging household appliances.,electricity,DISCOM,Ward 25 - Rau,Indore,2026-11-15T21:32:28,open,1
+CMP-0486,Tap water pressure is extremely low and muddy water is coming.,water,PHED,Ward 19 - Rajwada,Indore,2026-11-15T20:30:12,in_progress,0
+CMP-0550,Ward mein 4 din se pani ki supply bilkul band hai. Call 9800098857 for update.,water,PHED,Ward 4 - Kolar,Bhopal,2026-11-15T19:48:17,reopened,1
+CMP-0543,Fair price shop is closed during working hours and ration is delayed.,ration,Food & Civil Supplies,Ward 12 - Vijay Nagar,Indore,2026-11-15T16:11:14,in_progress,0
+CMP-0111,Tap water pressure is extremely low and muddy water is coming.,water,PHED,Ward 7 - TT Nagar,Bhopal,2026-11-15T15:41:47,closed,0
+CMP-0674,खुदाई के बाद सड़क की मरम्मत नहीं की गई है। Reply on caleb78@example.com.,roads,PWD,Ward 1 - Arera,Bhopal,2026-11-15T14:38:42,closed,0
+CMP-0103,पेयजल पाइपलाइन में लीकेज के कारण गंदा पानी आ रहा है।,water,Municipal Water Works,Ward 22 - Palasia,Indore,2026-11-15T14:38:06,closed,0
+CMP-0733,Vridhavastha pension 3 mahine se khate mein nahi aayi hai.,pension,Social Welfare Dept,Ward 8 - Wright Town,Jabalpur,2026-11-15T12:14:43,open,0
+CMP-0626,"Baarish ke baad sadak par pani bhar jata hai, repair nahi hui.",roads,Municipal Works,Ward 4 - Kolar,Bhopal,2026-11-15T11:21:49,open,0
+CMP-0774,Road surface is broken and waterlogged after light rain. Call 9800091650 for update.,roads,PWD,Ward 7 - TT Nagar,Bhopal,2026-11-15T07:58:20,closed,0
+CMP-0371,Widow pension status shows approved but bank transfer is pending.,pension,Treasury Pension Cell,Ward 25 - Rau,Indore,2026-11-15T06:09:02,in_progress,0
+CMP-0320,Widow pension status shows approved but bank transfer is pending.,pension,Social Welfare Dept,Ward 20 - Adhartal,Jabalpur,2026-11-15T05:23:33,closed,0
+CMP-0954,Monthly wheat and rice quota was not distributed this month.,ration,Food & Civil Supplies,Ward 1 - Arera,Bhopal,2026-11-15T01:54:53,closed,0
+CMP-0838,"Main road par bade gaddhe hain, chalna mushkil ho gaya hai.",roads,PWD,Ward 3 - Civil Lines,Jabalpur,2026-11-14T22:35:59,closed,0
+CMP-0750,वोल्टेज बहुत कम ज्यादा हो रहा है जिससे उपकरण खराब हो रहे हैं।,electricity,DISCOM,Ward 3 - Civil Lines,Jabalpur,2026-11-14T20:02:41,closed,0
+CMP-0802,"Baarish ke baad sadak par pani bhar jata hai, repair nahi hui.",roads,Municipal Works,Ward 12 - Vijay Nagar,Indore,2026-11-14T19:28:38,closed,0
+CMP-0120,Monthly wheat and rice quota was not distributed this month.,ration,Food & Civil Supplies,Ward 19 - Rajwada,Indore,2026-11-14T19:20:20,closed,0
+CMP-0482,Road surface is broken and waterlogged after light rain.,roads,Municipal Works,Ward 19 - Rajwada,Indore,2026-11-14T19:00:14,closed,0
+CMP-0453,Frequent unscheduled power cuts lasting 5 to 6 hours daily.,electricity,State Electricity Board,Ward 20 - Adhartal,Jabalpur,2026-11-14T17:34:44,open,0
+CMP-0466,Voltage fluctuation is damaging household appliances. Reply on saumyamall@example.com.,electricity,DISCOM,Ward 12 - Vijay Nagar,Indore,2026-11-14T17:32:12,open,0
+CMP-0436,राशन दुकान की ई-पॉस मशीन बार-बार खराब हो रही है।,ration,Food & Civil Supplies,Ward 3 - Civil Lines,Jabalpur,2026-11-14T07:59:06,open,0
+CMP-0669,वोल्टेज बहुत कम ज्यादा हो रहा है जिससे उपकरण खराब हो रहे हैं। Call 9800074478 for update.,electricity,State Electricity Board,Ward 19 - Rajwada,Indore,2026-11-14T07:35:23,closed,0
+CMP-0794,Biometric POS machine at ration shop is failing repeatedly.,ration,Food & Civil Supplies,Ward 7 - TT Nagar,Bhopal,2026-11-14T05:07:46,open,0
+CMP-0885,उचित मूल्य की दुकान समय पर नहीं खुलती और राशन नहीं मिल रहा है।,ration,Food & Civil Supplies,Ward 25 - Rau,Indore,2026-11-14T04:53:40,closed,0
+CMP-0673,वार्ड की स्ट्रीट लाइटें एक सप्ताह से बंद पड़ी हैं।,electricity,State Electricity Board,Ward 7 - TT Nagar,Bhopal,2026-11-14T03:30:36,open,0
+CMP-0591,"Vidhwa pension ruki hui hai, office ke chakkar lagane pad rahe hain.",pension,Treasury Pension Cell,Ward 4 - Kolar,Bhopal,2026-11-14T03:09:46,open,0
+CMP-0966,Raat ko baar baar light jaati hai aur street light band hai.,electricity,State Electricity Board,Ward 1 - Arera,Bhopal,2026-11-14T02:38:58,in_progress,0
+CMP-0286,"Vidhwa pension ruki hui hai, office ke chakkar lagane pad rahe hain.",pension,Social Welfare Dept,Ward 3 - Civil Lines,Jabalpur,2026-11-14T02:24:20,in_progress,0
+CMP-0740,पिछले तीन दिनों से नल में पानी नहीं आ रहा है।,water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-11-14T01:13:45,closed,0
+CMP-0386,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है।,ration,Food & Civil Supplies,Ward 19 - Rajwada,Indore,2026-11-14T00:50:31,closed,0
+CMP-0381,उचित मूल्य की दुकान समय पर नहीं खुलती और राशन नहीं मिल रहा है।,ration,Food & Civil Supplies,Ward 1 - Arera,Bhopal,2026-11-14T00:16:02,open,0
+CMP-0272,Fair price shop is closed during working hours and ration is delayed.,ration,Food & Civil Supplies,Ward 1 - Arera,Bhopal,2026-11-13T21:58:12,closed,0
+CMP-0687,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है।,ration,Food & Civil Supplies,Ward 3 - Civil Lines,Jabalpur,2026-11-13T20:08:18,closed,0
+CMP-0254,Street lights in the ward have not been working for a week.,electricity,DISCOM,Ward 4 - Kolar,Bhopal,2026-11-13T18:35:12,open,0
+CMP-0585,Ration dukaan samay par nahi khulti aur gehu chawal nahi mila.,ration,Food & Civil Supplies,Ward 1 - Arera,Bhopal,2026-11-13T17:39:45,reopened,1
+CMP-0984,पिछले कई दिनों से बिजली की अघोषित कटौती हो रही है।,electricity,State Electricity Board,Ward 4 - Kolar,Bhopal,2026-11-13T14:37:13,in_progress,0
+CMP-0373,Ration dukaan samay par nahi khulti aur gehu chawal nahi mila.,ration,Food & Civil Supplies,Ward 4 - Kolar,Bhopal,2026-11-13T13:34:07,open,0
+CMP-0506,वार्ड की स्ट्रीट लाइटें एक सप्ताह से बंद पड़ी हैं।,electricity,State Electricity Board,Ward 7 - TT Nagar,Bhopal,2026-11-13T11:50:08,closed,0
+CMP-0844,Dug-up road for cable work has not been repaired for a month.,roads,Municipal Works,Ward 1 - Arera,Bhopal,2026-11-13T10:45:58,closed,0
+CMP-0110,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है। Call 9800082692 for update.,pension,Treasury Pension Cell,Ward 20 - Adhartal,Jabalpur,2026-11-13T08:54:10,reopened,1
+CMP-0557,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है।,pension,Treasury Pension Cell,Ward 15 - Garha,Jabalpur,2026-11-13T05:54:23,reopened,1
+CMP-0595,Pension portal par approved dikhata hai par paisa nahi aaya.,pension,Social Welfare Dept,Ward 4 - Kolar,Bhopal,2026-11-13T05:46:20,closed,0
+CMP-0310,Fair price shop is closed during working hours and ration is delayed.,ration,Food & Civil Supplies,Ward 8 - Wright Town,Jabalpur,2026-11-13T01:28:17,reopened,1
+CMP-0830,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है।,pension,Treasury Pension Cell,Ward 15 - Garha,Jabalpur,2026-11-13T01:23:42,reopened,1
+CMP-0668,पिछले तीन दिनों से नल में पानी नहीं आ रहा है।,water,Municipal Water Works,Ward 25 - Rau,Indore,2026-11-13T01:11:50,closed,0
+CMP-0786,उचित मूल्य की दुकान समय पर नहीं खुलती और राशन नहीं मिल रहा है।,ration,Food & Civil Supplies,Ward 7 - TT Nagar,Bhopal,2026-11-13T00:57:21,open,0
+CMP-0492,उचित मूल्य की दुकान समय पर नहीं खुलती और राशन नहीं मिल रहा है।,ration,Food & Civil Supplies,Ward 4 - Kolar,Bhopal,2026-11-13T00:29:54,closed,0
+CMP-0729,वोल्टेज बहुत कम ज्यादा हो रहा है जिससे उपकरण खराब हो रहे हैं।,electricity,State Electricity Board,Ward 7 - TT Nagar,Bhopal,2026-11-12T23:34:11,reopened,1
+CMP-0474,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है। Reply on duttapahal@example.com.,ration,Food & Civil Supplies,Ward 3 - Civil Lines,Jabalpur,2026-11-12T23:29:27,closed,0
+CMP-0747,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है।,ration,Food & Civil Supplies,Ward 12 - Vijay Nagar,Indore,2026-11-12T22:49:16,closed,0
+CMP-0130,"Bijli subah se gayi hui hai, transformer kharab hai.",electricity,DISCOM,Ward 15 - Garha,Jabalpur,2026-11-12T21:31:24,closed,0
+CMP-0508,वोल्टेज बहुत कम ज्यादा हो रहा है जिससे उपकरण खराब हो रहे हैं।,electricity,DISCOM,Ward 4 - Kolar,Bhopal,2026-11-12T20:30:36,closed,0
+CMP-0452,"Main road par bade gaddhe hain, chalna mushkil ho gaya hai.",roads,PWD,Ward 4 - Kolar,Bhopal,2026-11-12T20:26:41,reopened,1
+CMP-0924,उचित मूल्य की दुकान समय पर नहीं खुलती और राशन नहीं मिल रहा है।,ration,Food & Civil Supplies,Ward 7 - TT Nagar,Bhopal,2026-11-12T18:35:08,open,0
+CMP-0177,Ration card me naam hone ke baad bhi anaj kam diya ja raha hai.,ration,Food & Civil Supplies,Ward 4 - Kolar,Bhopal,2026-11-12T15:37:22,in_progress,0
+CMP-0406,वार्ड की स्ट्रीट लाइटें एक सप्ताह से बंद पड़ी हैं।,electricity,State Electricity Board,Ward 7 - TT Nagar,Bhopal,2026-11-12T15:31:56,reopened,1
+CMP-0429,Dug-up road for cable work has not been repaired for a month.,roads,Municipal Works,Ward 20 - Adhartal,Jabalpur,2026-11-12T10:38:03,in_progress,0
+CMP-0187,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है।,ration,Food & Civil Supplies,Ward 1 - Arera,Bhopal,2026-11-12T10:21:12,closed,0
+CMP-0940,Monthly wheat and rice quota was not distributed this month.,ration,Food & Civil Supplies,Ward 22 - Palasia,Indore,2026-11-12T09:40:00,closed,0
+CMP-0701,Ration dukaan samay par nahi khulti aur gehu chawal nahi mila.,ration,Food & Civil Supplies,Ward 20 - Adhartal,Jabalpur,2026-11-12T02:45:29,closed,0
+CMP-0193,No water supply in our ward for the past three days.,water,Municipal Water Works,Ward 1 - Arera,Bhopal,2026-11-12T01:25:40,closed,0
+CMP-0649,"Vidhwa pension ruki hui hai, office ke chakkar lagane pad rahe hain.",pension,Treasury Pension Cell,Ward 4 - Kolar,Bhopal,2026-11-11T23:53:57,closed,0
+CMP-0438,Street lights in the ward have not been working for a week.,electricity,State Electricity Board,Ward 3 - Civil Lines,Jabalpur,2026-11-11T22:00:25,open,0
+CMP-0419,Fair price shop is closed during working hours and ration is delayed.,ration,Food & Civil Supplies,Ward 25 - Rau,Indore,2026-11-11T21:13:51,open,0
+CMP-0176,पेयजल पाइपलाइन में लीकेज के कारण गंदा पानी आ रहा है।,water,Municipal Water Works,Ward 7 - TT Nagar,Bhopal,2026-11-11T17:36:36,in_progress,0
+CMP-0327,वार्ड की स्ट्रीट लाइटें एक सप्ताह से बंद पड़ी हैं।,electricity,DISCOM,Ward 4 - Kolar,Bhopal,2026-11-11T16:20:32,closed,0
+CMP-0588,Monthly wheat and rice quota was not distributed this month.,ration,Food & Civil Supplies,Ward 20 - Adhartal,Jabalpur,2026-11-11T14:51:26,in_progress,0
+CMP-0274,Tap water pressure is extremely low and muddy water is coming.,water,Municipal Water Works,Ward 15 - Garha,Jabalpur,2026-11-11T14:33:21,in_progress,0
+CMP-0644,"Main road par bade gaddhe hain, chalna mushkil ho gaya hai.",roads,Municipal Works,Ward 14 - Govindpura,Bhopal,2026-11-11T14:28:35,closed,0
+CMP-0307,वार्ड की स्ट्रीट लाइटें एक सप्ताह से बंद पड़ी हैं।,electricity,DISCOM,Ward 20 - Adhartal,Jabalpur,2026-11-11T12:56:55,open,0
+CMP-0159,"Main road par bade gaddhe hain, chalna mushkil ho gaya hai.",roads,PWD,Ward 12 - Vijay Nagar,Indore,2026-11-11T12:48:57,closed,0
+CMP-0772,Old age pension has not been credited for the last three months.,pension,Treasury Pension Cell,Ward 4 - Kolar,Bhopal,2026-11-11T12:35:24,closed,0
+CMP-0670,Deep potholes on the main ward road are causing accidents.,roads,PWD,Ward 8 - Wright Town,Jabalpur,2026-11-11T11:58:14,closed,0
+CMP-0330,"Baarish ke baad sadak par pani bhar jata hai, repair nahi hui.",roads,Municipal Works,Ward 12 - Vijay Nagar,Indore,2026-11-11T06:35:49,open,0
+CMP-0831,Ward mein 4 din se pani ki supply bilkul band hai.,water,PHED,Ward 1 - Arera,Bhopal,2026-11-11T03:57:25,closed,0
+CMP-0690,Road surface is broken and waterlogged after light rain.,roads,Municipal Works,Ward 8 - Wright Town,Jabalpur,2026-11-11T02:31:18,closed,0
+CMP-0469,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है।,pension,Treasury Pension Cell,Ward 25 - Rau,Indore,2026-11-10T21:07:06,closed,0
+CMP-0343,Raat ko baar baar light jaati hai aur street light band hai.,electricity,DISCOM,Ward 25 - Rau,Indore,2026-11-10T18:03:26,closed,0
+CMP-0636,"Vidhwa pension ruki hui hai, office ke chakkar lagane pad rahe hain.",pension,Social Welfare Dept,Ward 8 - Wright Town,Jabalpur,2026-11-10T15:16:13,closed,0
+CMP-0705,"Baarish ke baad sadak par pani bhar jata hai, repair nahi hui.",roads,PWD,Ward 8 - Wright Town,Jabalpur,2026-11-10T12:42:21,open,0
+CMP-0052,Power outage complaint was marked closed without fixing the feeder line.,electricity,DISCOM,Ward 7 - TT Nagar,Bhopal,2026-11-10T12:31:39,closed,1
+CMP-0623,Monthly wheat and rice quota was not distributed this month.,ration,Food & Civil Supplies,Ward 22 - Palasia,Indore,2026-11-10T11:46:54,closed,0
+CMP-0414,"Nal mein ganda pani aa raha hai, supply band hai.",water,PHED,Ward 8 - Wright Town,Jabalpur,2026-11-10T11:21:11,closed,0
+CMP-0781,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है।,ration,Food & Civil Supplies,Ward 4 - Kolar,Bhopal,2026-11-10T10:27:09,open,0
+CMP-0472,Disability pension stopped suddenly without any notice.,pension,Treasury Pension Cell,Ward 22 - Palasia,Indore,2026-11-10T05:36:31,in_progress,0
+CMP-0545,वार्ड की स्ट्रीट लाइटें एक सप्ताह से बंद पड़ी हैं।,electricity,State Electricity Board,Ward 19 - Rajwada,Indore,2026-11-10T01:41:16,in_progress,0
+CMP-0216,"Bijli subah se gayi hui hai, transformer kharab hai.",electricity,DISCOM,Ward 1 - Arera,Bhopal,2026-11-10T00:39:31,closed,0
+CMP-0415,खुदाई के बाद सड़क की मरम्मत नहीं की गई है।,roads,PWD,Ward 8 - Wright Town,Jabalpur,2026-11-09T14:53:00,closed,0
+CMP-0205,उचित मूल्य की दुकान समय पर नहीं खुलती और राशन नहीं मिल रहा है। Call 9800080329 for update.,ration,Food & Civil Supplies,Ward 3 - Civil Lines,Jabalpur,2026-11-09T13:48:41,closed,0
+CMP-0650,विधवा पेंशन बिना किसी सूचना के रोक दी गई है।,pension,Treasury Pension Cell,Ward 19 - Rajwada,Indore,2026-11-09T13:35:48,open,0
+CMP-0798,Old age pension has not been credited for the last three months.,pension,Treasury Pension Cell,Ward 8 - Wright Town,Jabalpur,2026-11-09T12:05:26,closed,0
+CMP-0257,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है।,ration,Food & Civil Supplies,Ward 14 - Govindpura,Bhopal,2026-11-09T10:50:11,in_progress,0
+CMP-0898,विधवा पेंशन बिना किसी सूचना के रोक दी गई है।,pension,Social Welfare Dept,Ward 12 - Vijay Nagar,Indore,2026-11-09T03:23:13,closed,0
+CMP-0367,उचित मूल्य की दुकान समय पर नहीं खुलती और राशन नहीं मिल रहा है।,ration,Food & Civil Supplies,Ward 4 - Kolar,Bhopal,2026-11-09T03:19:59,reopened,1
+CMP-0717,Street lights in the ward have not been working for a week.,electricity,DISCOM,Ward 15 - Garha,Jabalpur,2026-11-09T02:13:32,closed,0
+CMP-0817,Disability pension stopped suddenly without any notice.,pension,Social Welfare Dept,Ward 7 - TT Nagar,Bhopal,2026-11-08T23:08:50,closed,0
+CMP-0186,Pension portal par approved dikhata hai par paisa nahi aaya.,pension,Social Welfare Dept,Ward 3 - Civil Lines,Jabalpur,2026-11-08T21:20:42,open,0
+CMP-0143,"Pani nahi aa raha hai subah se, tankar bhi nahi aaya.",water,Municipal Water Works,Ward 12 - Vijay Nagar,Indore,2026-11-08T18:37:04,open,0
+CMP-0810,पिछले तीन महीने से वृद्धावस्था पेंशन खाते में नहीं आई है।,pension,Social Welfare Dept,Ward 14 - Govindpura,Bhopal,2026-11-08T17:36:51,closed,0
+CMP-0166,वार्ड की स्ट्रीट लाइटें एक सप्ताह से बंद पड़ी हैं।,electricity,State Electricity Board,Ward 3 - Civil Lines,Jabalpur,2026-11-08T16:46:59,closed,0
+CMP-0323,Deep potholes on the main ward road are causing accidents.,roads,PWD,Ward 19 - Rajwada,Indore,2026-11-08T16:19:44,open,0
+CMP-0727,"Pani nahi aa raha hai subah se, tankar bhi nahi aaya.",water,PHED,Ward 20 - Adhartal,Jabalpur,2026-11-08T14:08:57,closed,0
+CMP-0895,खुदाई के बाद सड़क की मरम्मत नहीं की गई है।,roads,PWD,Ward 1 - Arera,Bhopal,2026-11-08T10:47:13,closed,0
+CMP-0433,"Bijli subah se gayi hui hai, transformer kharab hai.",electricity,DISCOM,Ward 25 - Rau,Indore,2026-11-08T08:51:08,closed,1
+CMP-0850,Biometric POS machine at ration shop is failing repeatedly.,ration,Food & Civil Supplies,Ward 7 - TT Nagar,Bhopal,2026-11-08T06:46:18,open,1
+CMP-0209,Pension portal par approved dikhata hai par paisa nahi aaya.,pension,Treasury Pension Cell,Ward 7 - TT Nagar,Bhopal,2026-11-08T04:52:39,open,0
+CMP-0141,उचित मूल्य की दुकान समय पर नहीं खुलती और राशन नहीं मिल रहा है।,ration,Food & Civil Supplies,Ward 1 - Arera,Bhopal,2026-11-08T04:34:23,in_progress,1
+CMP-0378,"Transformer se spark aa raha hai, complaint par action nahi hua.",electricity,DISCOM,Ward 20 - Adhartal,Jabalpur,2026-11-08T03:28:18,reopened,1
+CMP-0417,Voltage fluctuation is damaging household appliances.,electricity,State Electricity Board,Ward 15 - Garha,Jabalpur,2026-11-07T23:02:18,open,0
+CMP-0347,Dug-up road for cable work has not been repaired for a month.,roads,PWD,Ward 14 - Govindpura,Bhopal,2026-11-07T19:55:31,closed,0
+CMP-0465,Fair price shop is closed during working hours and ration is delayed.,ration,Food & Civil Supplies,Ward 20 - Adhartal,Jabalpur,2026-11-07T19:43:45,closed,0
+CMP-0161,खुदाई के बाद सड़क की मरम्मत नहीं की गई है।,roads,PWD,Ward 7 - TT Nagar,Bhopal,2026-11-07T19:17:51,reopened,1
+CMP-0660,विधवा पेंशन बिना किसी सूचना के रोक दी गई है।,pension,Treasury Pension Cell,Ward 15 - Garha,Jabalpur,2026-11-07T19:04:18,open,0
+CMP-0504,Ration card me naam hone ke baad bhi anaj kam diya ja raha hai.,ration,Food & Civil Supplies,Ward 1 - Arera,Bhopal,2026-11-07T18:35:09,open,1
+CMP-0510,Monthly wheat and rice quota was not distributed this month.,ration,Food & Civil Supplies,Ward 3 - Civil Lines,Jabalpur,2026-11-07T16:55:50,closed,0
+CMP-0566,"Transformer se spark aa raha hai, complaint par action nahi hua.",electricity,State Electricity Board,Ward 12 - Vijay Nagar,Indore,2026-11-07T15:35:40,in_progress,0
+CMP-0164,Tap water pressure is extremely low and muddy water is coming.,water,PHED,Ward 4 - Kolar,Bhopal,2026-11-07T11:30:31,closed,0
+CMP-0962,पिछले कई दिनों से बिजली की अघोषित कटौती हो रही है।,electricity,DISCOM,Ward 1 - Arera,Bhopal,2026-11-07T11:02:14,closed,0
+CMP-0556,No water supply in our ward for the past three days.,water,PHED,Ward 4 - Kolar,Bhopal,2026-11-07T07:34:27,in_progress,0
+CMP-0544,Road surface is broken and waterlogged after light rain.,roads,PWD,Ward 15 - Garha,Jabalpur,2026-11-07T06:16:08,closed,0
+CMP-0125,Road surface is broken and waterlogged after light rain.,roads,Municipal Works,Ward 8 - Wright Town,Jabalpur,2026-11-07T04:45:38,closed,0
+CMP-0611,"Transformer se spark aa raha hai, complaint par action nahi hua.",electricity,State Electricity Board,Ward 3 - Civil Lines,Jabalpur,2026-11-07T04:06:53,in_progress,0
+CMP-0102,वार्ड की स्ट्रीट लाइटें एक सप्ताह से बंद पड़ी हैं।,electricity,State Electricity Board,Ward 7 - TT Nagar,Bhopal,2026-11-07T03:17:28,in_progress,0
+CMP-0108,Road surface is broken and waterlogged after light rain. Call 9800091416 for update.,roads,PWD,Ward 25 - Rau,Indore,2026-11-07T01:56:18,closed,0
+CMP-0181,"Pani nahi aa raha hai subah se, tankar bhi nahi aaya.",water,PHED,Ward 3 - Civil Lines,Jabalpur,2026-11-07T01:01:15,closed,0
+CMP-0308,मुख्य सड़क पर बड़े गड्ढे हो गए हैं जिससे दुर्घटना का खतरा है।,roads,Municipal Works,Ward 8 - Wright Town,Jabalpur,2026-11-06T23:00:07,open,0
+CMP-0289,उचित मूल्य की दुकान समय पर नहीं खुलती और राशन नहीं मिल रहा है।,ration,Food & Civil Supplies,Ward 3 - Civil Lines,Jabalpur,2026-11-06T20:58:57,closed,0
+CMP-0853,वोल्टेज बहुत कम ज्यादा हो रहा है जिससे उपकरण खराब हो रहे हैं।,electricity,DISCOM,Ward 4 - Kolar,Bhopal,2026-11-06T19:41:06,open,0
+CMP-0313,Ration dukaan samay par nahi khulti aur gehu chawal nahi mila.,ration,Food & Civil Supplies,Ward 7 - TT Nagar,Bhopal,2026-11-06T17:51:53,in_progress,0
+CMP-0627,राशन दुकान की ई-पॉस मशीन बार-बार खराब हो रही है।,ration,Food & Civil Supplies,Ward 14 - Govindpura,Bhopal,2026-11-06T17:28:44,open,0
+CMP-0783,Ration dukaan samay par nahi khulti aur gehu chawal nahi mila.,ration,Food & Civil Supplies,Ward 8 - Wright Town,Jabalpur,2026-11-06T17:10:16,closed,0
+CMP-0715,Ward mein 4 din se pani ki supply bilkul band hai.,water,Municipal Water Works,Ward 15 - Garha,Jabalpur,2026-11-06T16:58:09,closed,0
+CMP-0131,"Pani nahi aa raha hai subah se, tankar bhi nahi aaya.",water,Municipal Water Works,Ward 25 - Rau,Indore,2026-11-06T15:43:56,closed,0
+CMP-0657,खुदाई के बाद सड़क की मरम्मत नहीं की गई है।,roads,Municipal Works,Ward 19 - Rajwada,Indore,2026-11-06T14:48:53,in_progress,0
+CMP-0548,वार्ड की स्ट्रीट लाइटें एक सप्ताह से बंद पड़ी हैं।,electricity,State Electricity Board,Ward 4 - Kolar,Bhopal,2026-11-06T13:26:51,closed,0
+CMP-0869,सुबह की सप्लाई में पानी बहुत कम दबाव से आ रहा है।,water,Municipal Water Works,Ward 12 - Vijay Nagar,Indore,2026-11-06T12:42:52,closed,0
+CMP-0359,Disability pension stopped suddenly without any notice.,pension,Social Welfare Dept,Ward 20 - Adhartal,Jabalpur,2026-11-06T11:12:54,closed,0
+CMP-0324,Drinking water pipeline is leaking heavily near the main crossing.,water,PHED,Ward 7 - TT Nagar,Bhopal,2026-11-06T10:46:23,reopened,1
+CMP-0300,Biometric POS machine at ration shop is failing repeatedly.,ration,Food & Civil Supplies,Ward 8 - Wright Town,Jabalpur,2026-11-06T10:24:48,closed,0
+CMP-0620,Disability pension stopped suddenly without any notice.,pension,Social Welfare Dept,Ward 15 - Garha,Jabalpur,2026-11-06T08:01:21,closed,0
+CMP-0385,Dug-up road for cable work has not been repaired for a month.,roads,PWD,Ward 25 - Rau,Indore,2026-11-06T02:46:36,closed,0
+CMP-0113,"Nal mein ganda pani aa raha hai, supply band hai.",water,Municipal Water Works,Ward 15 - Garha,Jabalpur,2026-11-06T02:34:42,in_progress,0
+CMP-0856,पिछले तीन महीने से वृद्धावस्था पेंशन खाते में नहीं आई है।,pension,Social Welfare Dept,Ward 1 - Arera,Bhopal,2026-11-05T23:31:22,closed,0
+CMP-0421,Dug-up road for cable work has not been repaired for a month.,roads,Municipal Works,Ward 12 - Vijay Nagar,Indore,2026-11-05T23:00:32,in_progress,0
+CMP-0505,"Baarish ke baad sadak par pani bhar jata hai, repair nahi hui.",roads,Municipal Works,Ward 1 - Arera,Bhopal,2026-11-05T22:52:14,in_progress,0
+CMP-0928,Ration card me naam hone ke baad bhi anaj kam diya ja raha hai.,ration,Food & Civil Supplies,Ward 4 - Kolar,Bhopal,2026-11-05T19:59:38,open,0
+CMP-0529,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है।,ration,Food & Civil Supplies,Ward 22 - Palasia,Indore,2026-11-05T18:43:51,closed,0
+CMP-0235,Biometric POS machine at ration shop is failing repeatedly.,ration,Food & Civil Supplies,Ward 20 - Adhartal,Jabalpur,2026-11-05T16:23:03,closed,0
+CMP-0792,पिछले तीन दिनों से नल में पानी नहीं आ रहा है।,water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-11-05T14:51:25,closed,0
+CMP-0628,मुख्य सड़क पर बड़े गड्ढे हो गए हैं जिससे दुर्घटना का खतरा है।,roads,PWD,Ward 8 - Wright Town,Jabalpur,2026-11-05T14:46:14,open,0
+CMP-0652,पिछले कई दिनों से बिजली की अघोषित कटौती हो रही है।,electricity,DISCOM,Ward 3 - Civil Lines,Jabalpur,2026-11-05T14:07:56,closed,0
+CMP-0153,"Is mahine ka ration abhi tak nahi mila, machine kharab bata rahe hain.",ration,Food & Civil Supplies,Ward 25 - Rau,Indore,2026-11-05T09:18:00,in_progress,0
+CMP-0892,"Is mahine ka ration abhi tak nahi mila, machine kharab bata rahe hain.",ration,Food & Civil Supplies,Ward 8 - Wright Town,Jabalpur,2026-11-05T08:35:19,reopened,1
+CMP-0795,Biometric POS machine at ration shop is failing repeatedly.,ration,Food & Civil Supplies,Ward 15 - Garha,Jabalpur,2026-11-05T07:37:44,in_progress,0
+CMP-0229,Dug-up road for cable work has not been repaired for a month.,roads,Municipal Works,Ward 19 - Rajwada,Indore,2026-11-05T06:27:00,closed,0
+CMP-0884,बारिश के कारण सड़क पर जलभराव की समस्या बनी हुई है।,roads,PWD,Ward 19 - Rajwada,Indore,2026-11-05T06:02:11,closed,0
+CMP-0725,"Baarish ke baad sadak par pani bhar jata hai, repair nahi hui.",roads,Municipal Works,Ward 15 - Garha,Jabalpur,2026-11-05T05:20:23,in_progress,0
+CMP-0297,पेयजल पाइपलाइन में लीकेज के कारण गंदा पानी आ रहा है।,water,Municipal Water Works,Ward 7 - TT Nagar,Bhopal,2026-11-05T03:29:44,open,0
+CMP-0136,Raat ko baar baar light jaati hai aur street light band hai.,electricity,State Electricity Board,Ward 12 - Vijay Nagar,Indore,2026-11-05T03:06:39,closed,0
+CMP-0507,पिछले तीन दिनों से नल में पानी नहीं आ रहा है।,water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-11-05T00:27:20,in_progress,0
+CMP-0179,Fair price shop is closed during working hours and ration is delayed.,ration,Food & Civil Supplies,Ward 15 - Garha,Jabalpur,2026-11-04T23:59:18,reopened,1
+CMP-0101,वोल्टेज बहुत कम ज्यादा हो रहा है जिससे उपकरण खराब हो रहे हैं।,electricity,DISCOM,Ward 4 - Kolar,Bhopal,2026-11-04T22:25:09,reopened,1
+CMP-0957,Voltage fluctuation is damaging household appliances. Call 9800036224 for update.,electricity,State Electricity Board,Ward 15 - Garha,Jabalpur,2026-11-04T22:01:27,closed,0
+CMP-0331,"Main road par bade gaddhe hain, chalna mushkil ho gaya hai.",roads,PWD,Ward 15 - Garha,Jabalpur,2026-11-04T19:48:23,closed,0
+CMP-0601,"Is mahine ka ration abhi tak nahi mila, machine kharab bata rahe hain.",ration,Food & Civil Supplies,Ward 25 - Rau,Indore,2026-11-04T19:12:43,closed,0
+CMP-0950,Sadak khudi padi hai aur mitti se dhool ud rahi hai.,roads,PWD,Ward 7 - TT Nagar,Bhopal,2026-11-04T15:30:21,open,1
+CMP-0555,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है।,ration,Food & Civil Supplies,Ward 8 - Wright Town,Jabalpur,2026-11-04T15:15:55,reopened,1
+CMP-0876,Voltage fluctuation is damaging household appliances.,electricity,DISCOM,Ward 19 - Rajwada,Indore,2026-11-04T14:47:22,reopened,1
+CMP-0728,Disability pension stopped suddenly without any notice.,pension,Social Welfare Dept,Ward 19 - Rajwada,Indore,2026-11-04T13:43:25,open,0
+CMP-0651,Biometric POS machine at ration shop is failing repeatedly.,ration,Food & Civil Supplies,Ward 12 - Vijay Nagar,Indore,2026-11-04T11:28:39,in_progress,0
+CMP-0818,"Nal mein ganda pani aa raha hai, supply band hai.",water,Municipal Water Works,Ward 15 - Garha,Jabalpur,2026-11-04T07:34:06,closed,0
+CMP-0689,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है।,pension,Social Welfare Dept,Ward 19 - Rajwada,Indore,2026-11-04T06:39:13,in_progress,0
+CMP-0993,विधवा पेंशन बिना किसी सूचना के रोक दी गई है।,pension,Treasury Pension Cell,Ward 20 - Adhartal,Jabalpur,2026-11-04T05:19:48,closed,1
+CMP-0443,Ward mein 4 din se pani ki supply bilkul band hai.,water,PHED,Ward 25 - Rau,Indore,2026-11-04T05:02:33,closed,0
+CMP-0779,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है।,ration,Food & Civil Supplies,Ward 4 - Kolar,Bhopal,2026-11-04T04:29:10,closed,0
+CMP-0183,Biometric POS machine at ration shop is failing repeatedly.,ration,Food & Civil Supplies,Ward 14 - Govindpura,Bhopal,2026-11-04T02:45:17,in_progress,0
+CMP-0337,Old age pension has not been credited for the last three months.,pension,Treasury Pension Cell,Ward 22 - Palasia,Indore,2026-11-04T02:44:15,open,0
+CMP-0912,"Is mahine ka ration abhi tak nahi mila, machine kharab bata rahe hain.",ration,Food & Civil Supplies,Ward 12 - Vijay Nagar,Indore,2026-11-04T02:31:32,closed,0
+CMP-0976,Widow pension status shows approved but bank transfer is pending.,pension,Social Welfare Dept,Ward 25 - Rau,Indore,2026-11-04T01:21:12,closed,0
+CMP-0384,Disability pension stopped suddenly without any notice.,pension,Treasury Pension Cell,Ward 14 - Govindpura,Bhopal,2026-11-04T01:12:24,closed,0
+CMP-0923,Fair price shop is closed during working hours and ration is delayed.,ration,Food & Civil Supplies,Ward 25 - Rau,Indore,2026-11-03T22:37:21,in_progress,0
+CMP-0813,Vridhavastha pension 3 mahine se khate mein nahi aayi hai.,pension,Social Welfare Dept,Ward 22 - Palasia,Indore,2026-11-03T20:31:52,closed,0
+CMP-0244,No water supply in our ward for the past three days.,water,Municipal Water Works,Ward 12 - Vijay Nagar,Indore,2026-11-03T19:37:05,closed,0
+CMP-0763,पिछले तीन महीने से वृद्धावस्था पेंशन खाते में नहीं आई है।,pension,Social Welfare Dept,Ward 19 - Rajwada,Indore,2026-11-03T18:34:14,in_progress,0
+CMP-0356,खुदाई के बाद सड़क की मरम्मत नहीं की गई है।,roads,Municipal Works,Ward 12 - Vijay Nagar,Indore,2026-11-03T17:27:41,closed,0
+CMP-0206,Sadak khudi padi hai aur mitti se dhool ud rahi hai.,roads,PWD,Ward 8 - Wright Town,Jabalpur,2026-11-03T17:00:27,closed,0
+CMP-0676,Fair price shop is closed during working hours and ration is delayed.,ration,Food & Civil Supplies,Ward 19 - Rajwada,Indore,2026-11-03T16:49:18,closed,0
+CMP-0859,Drinking water pipeline is leaking heavily near the main crossing.,water,Municipal Water Works,Ward 25 - Rau,Indore,2026-11-03T16:42:43,closed,0
+CMP-0811,Sadak khudi padi hai aur mitti se dhool ud rahi hai.,roads,PWD,Ward 25 - Rau,Indore,2026-11-03T15:47:11,closed,0
+CMP-0271,वार्ड की स्ट्रीट लाइटें एक सप्ताह से बंद पड़ी हैं।,electricity,DISCOM,Ward 15 - Garha,Jabalpur,2026-11-03T15:28:13,closed,0
+CMP-0819,Sadak khudi padi hai aur mitti se dhool ud rahi hai.,roads,Municipal Works,Ward 1 - Arera,Bhopal,2026-11-03T14:47:39,reopened,1
+CMP-0290,सुबह की सप्लाई में पानी बहुत कम दबाव से आ रहा है।,water,PHED,Ward 25 - Rau,Indore,2026-11-03T13:43:39,open,0
+CMP-0051,Transformer fault in Ward 7 keeps tripping again right after ticket closure.,electricity,DISCOM,Ward 7 - TT Nagar,Bhopal,2026-11-03T12:31:39,closed,1
+CMP-0512,Dug-up road for cable work has not been repaired for a month.,roads,PWD,Ward 1 - Arera,Bhopal,2026-11-03T10:05:36,in_progress,0
+CMP-0801,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है।,pension,Treasury Pension Cell,Ward 1 - Arera,Bhopal,2026-11-03T09:21:23,closed,1
+CMP-0677,"Pani nahi aa raha hai subah se, tankar bhi nahi aaya.",water,Municipal Water Works,Ward 3 - Civil Lines,Jabalpur,2026-11-03T07:30:58,in_progress,0
+CMP-0445,पिछले कई दिनों से बिजली की अघोषित कटौती हो रही है।,electricity,DISCOM,Ward 1 - Arera,Bhopal,2026-11-03T05:11:11,reopened,1
+CMP-0604,Disability pension stopped suddenly without any notice.,pension,Social Welfare Dept,Ward 3 - Civil Lines,Jabalpur,2026-11-03T04:41:52,in_progress,0
+CMP-0503,Disability pension stopped suddenly without any notice.,pension,Social Welfare Dept,Ward 8 - Wright Town,Jabalpur,2026-11-03T03:20:25,open,0
+CMP-0780,Sadak khudi padi hai aur mitti se dhool ud rahi hai.,roads,Municipal Works,Ward 19 - Rajwada,Indore,2026-11-03T03:12:55,closed,0
+CMP-0158,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है।,pension,Treasury Pension Cell,Ward 19 - Rajwada,Indore,2026-11-03T03:01:56,closed,0
+CMP-0273,Fair price shop is closed during working hours and ration is delayed.,ration,Food & Civil Supplies,Ward 3 - Civil Lines,Jabalpur,2026-11-03T02:49:54,closed,0
+CMP-0350,"Bijli subah se gayi hui hai, transformer kharab hai.",electricity,DISCOM,Ward 3 - Civil Lines,Jabalpur,2026-11-03T02:39:37,in_progress,1
+CMP-0537,Disability pension stopped suddenly without any notice.,pension,Social Welfare Dept,Ward 12 - Vijay Nagar,Indore,2026-11-03T01:23:48,closed,0
+CMP-0582,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है।,pension,Social Welfare Dept,Ward 3 - Civil Lines,Jabalpur,2026-11-03T00:43:59,closed,0
+CMP-0935,Vridhavastha pension 3 mahine se khate mein nahi aayi hai.,pension,Social Welfare Dept,Ward 3 - Civil Lines,Jabalpur,2026-11-03T00:08:27,open,0
+CMP-0683,Disability pension stopped suddenly without any notice.,pension,Social Welfare Dept,Ward 20 - Adhartal,Jabalpur,2026-11-03T00:08:15,closed,0
+CMP-0396,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है।,ration,Food & Civil Supplies,Ward 19 - Rajwada,Indore,2026-11-02T22:51:12,closed,0
+CMP-0236,Deep potholes on the main ward road are causing accidents.,roads,Municipal Works,Ward 4 - Kolar,Bhopal,2026-11-02T20:58:57,reopened,1
+CMP-0212,"Main road par bade gaddhe hain, chalna mushkil ho gaya hai.",roads,Municipal Works,Ward 1 - Arera,Bhopal,2026-11-02T19:38:57,closed,0
+CMP-0614,Ration dukaan samay par nahi khulti aur gehu chawal nahi mila.,ration,Food & Civil Supplies,Ward 15 - Garha,Jabalpur,2026-11-02T19:02:03,closed,0
+CMP-0858,"Nal mein ganda pani aa raha hai, supply band hai.",water,Municipal Water Works,Ward 1 - Arera,Bhopal,2026-11-02T17:38:24,in_progress,0
+CMP-0317,राशन दुकान की ई-पॉस मशीन बार-बार खराब हो रही है।,ration,Food & Civil Supplies,Ward 19 - Rajwada,Indore,2026-11-02T17:36:38,closed,0
+CMP-0304,खुदाई के बाद सड़क की मरम्मत नहीं की गई है।,roads,Municipal Works,Ward 1 - Arera,Bhopal,2026-11-02T16:36:05,closed,0
+CMP-0713,"Bijli subah se gayi hui hai, transformer kharab hai.",electricity,DISCOM,Ward 7 - TT Nagar,Bhopal,2026-11-02T15:59:56,open,1
+CMP-0227,Street lights in the ward have not been working for a week.,electricity,State Electricity Board,Ward 15 - Garha,Jabalpur,2026-11-02T14:10:29,closed,0
+CMP-0756,"Vidhwa pension ruki hui hai, office ke chakkar lagane pad rahe hain.",pension,Treasury Pension Cell,Ward 4 - Kolar,Bhopal,2026-11-02T12:03:10,closed,0
+CMP-0520,Deep potholes on the main ward road are causing accidents.,roads,PWD,Ward 12 - Vijay Nagar,Indore,2026-11-02T11:35:17,closed,0
+CMP-0383,Monthly wheat and rice quota was not distributed this month.,ration,Food & Civil Supplies,Ward 12 - Vijay Nagar,Indore,2026-11-02T11:14:03,open,0
+CMP-0180,Fair price shop is closed during working hours and ration is delayed.,ration,Food & Civil Supplies,Ward 20 - Adhartal,Jabalpur,2026-11-02T10:32:33,open,0
+CMP-0996,Pension portal par approved dikhata hai par paisa nahi aaya.,pension,Treasury Pension Cell,Ward 20 - Adhartal,Jabalpur,2026-11-02T07:38:49,in_progress,0
+CMP-0527,Voltage fluctuation is damaging household appliances.,electricity,DISCOM,Ward 4 - Kolar,Bhopal,2026-11-02T06:24:39,closed,0
+CMP-0309,"Vidhwa pension ruki hui hai, office ke chakkar lagane pad rahe hain.",pension,Social Welfare Dept,Ward 3 - Civil Lines,Jabalpur,2026-11-02T03:08:53,closed,0
+CMP-0737,Ration card me naam hone ke baad bhi anaj kam diya ja raha hai.,ration,Food & Civil Supplies,Ward 8 - Wright Town,Jabalpur,2026-11-02T03:00:35,closed,0
+CMP-0755,"Main road par bade gaddhe hain, chalna mushkil ho gaya hai.",roads,PWD,Ward 3 - Civil Lines,Jabalpur,2026-11-02T00:09:27,closed,0
+CMP-0889,विधवा पेंशन बिना किसी सूचना के रोक दी गई है।,pension,Social Welfare Dept,Ward 12 - Vijay Nagar,Indore,2026-11-01T21:01:22,closed,0
+CMP-0242,वार्ड की स्ट्रीट लाइटें एक सप्ताह से बंद पड़ी हैं।,electricity,State Electricity Board,Ward 15 - Garha,Jabalpur,2026-11-01T20:59:56,in_progress,0
+CMP-0787,Fair price shop is closed during working hours and ration is delayed.,ration,Food & Civil Supplies,Ward 19 - Rajwada,Indore,2026-11-01T20:44:32,in_progress,1
+CMP-0933,Monthly wheat and rice quota was not distributed this month.,ration,Food & Civil Supplies,Ward 14 - Govindpura,Bhopal,2026-11-01T16:55:01,closed,0
+CMP-0301,"Vidhwa pension ruki hui hai, office ke chakkar lagane pad rahe hain.",pension,Social Welfare Dept,Ward 25 - Rau,Indore,2026-11-01T14:18:48,reopened,1
+CMP-0972,"Nal mein ganda pani aa raha hai, supply band hai.",water,Municipal Water Works,Ward 7 - TT Nagar,Bhopal,2026-11-01T13:39:51,closed,0
+CMP-0389,"Is mahine ka ration abhi tak nahi mila, machine kharab bata rahe hain.",ration,Food & Civil Supplies,Ward 15 - Garha,Jabalpur,2026-11-01T13:31:51,open,0
+CMP-0955,Road surface is broken and waterlogged after light rain.,roads,Municipal Works,Ward 20 - Adhartal,Jabalpur,2026-11-01T13:24:53,closed,0
+CMP-0394,Pension portal par approved dikhata hai par paisa nahi aaya.,pension,Treasury Pension Cell,Ward 20 - Adhartal,Jabalpur,2026-11-01T11:51:24,closed,0
+CMP-0866,Monthly wheat and rice quota was not distributed this month.,ration,Food & Civil Supplies,Ward 25 - Rau,Indore,2026-11-01T10:26:21,closed,0
+CMP-0734,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है।,ration,Food & Civil Supplies,Ward 7 - TT Nagar,Bhopal,2026-11-01T09:10:48,closed,0
+CMP-0621,Tap water pressure is extremely low and muddy water is coming.,water,PHED,Ward 3 - Civil Lines,Jabalpur,2026-11-01T07:44:00,in_progress,0
+CMP-0711,Vridhavastha pension 3 mahine se khate mein nahi aayi hai.,pension,Treasury Pension Cell,Ward 8 - Wright Town,Jabalpur,2026-11-01T05:43:02,closed,0
+CMP-0907,Widow pension status shows approved but bank transfer is pending.,pension,Social Welfare Dept,Ward 14 - Govindpura,Bhopal,2026-11-01T05:27:29,closed,0
+CMP-0237,मुख्य सड़क पर बड़े गड्ढे हो गए हैं जिससे दुर्घटना का खतरा है।,roads,Municipal Works,Ward 8 - Wright Town,Jabalpur,2026-11-01T04:46:50,closed,0
+CMP-0268,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है।,pension,Treasury Pension Cell,Ward 3 - Civil Lines,Jabalpur,2026-11-01T01:58:32,in_progress,0
+CMP-0240,Street lights in the ward have not been working for a week.,electricity,DISCOM,Ward 4 - Kolar,Bhopal,2026-10-31T21:25:53,in_progress,0
+CMP-0893,No water supply in our ward for the past three days.,water,PHED,Ward 19 - Rajwada,Indore,2026-10-31T18:29:24,open,0
+CMP-0820,बारिश के कारण सड़क पर जलभराव की समस्या बनी हुई है।,roads,PWD,Ward 7 - TT Nagar,Bhopal,2026-10-31T14:41:24,open,0
+CMP-0958,Voltage fluctuation is damaging household appliances.,electricity,State Electricity Board,Ward 14 - Govindpura,Bhopal,2026-10-31T12:57:38,in_progress,0
+CMP-0973,पिछले तीन महीने से वृद्धावस्था पेंशन खाते में नहीं आई है।,pension,Treasury Pension Cell,Ward 12 - Vijay Nagar,Indore,2026-10-31T12:05:12,open,0
+CMP-0703,"Vidhwa pension ruki hui hai, office ke chakkar lagane pad rahe hain. Call 9800039083 for update.",pension,Social Welfare Dept,Ward 1 - Arera,Bhopal,2026-10-31T11:10:12,in_progress,0
+CMP-0776,Dug-up road for cable work has not been repaired for a month. Reply on bathvedant@example.com.,roads,PWD,Ward 3 - Civil Lines,Jabalpur,2026-10-31T10:51:18,closed,0
+CMP-0739,पिछले तीन दिनों से नल में पानी नहीं आ रहा है।,water,PHED,Ward 14 - Govindpura,Bhopal,2026-10-31T09:35:44,open,0
+CMP-0946,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है।,pension,Social Welfare Dept,Ward 4 - Kolar,Bhopal,2026-10-31T04:54:31,closed,0
+CMP-0625,सुबह की सप्लाई में पानी बहुत कम दबाव से आ रहा है। Call 9800095792 for update.,water,PHED,Ward 8 - Wright Town,Jabalpur,2026-10-31T04:04:08,open,0
+CMP-0107,"Vidhwa pension ruki hui hai, office ke chakkar lagane pad rahe hain.",pension,Treasury Pension Cell,Ward 8 - Wright Town,Jabalpur,2026-10-31T03:43:13,closed,0
+CMP-0667,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है।,pension,Treasury Pension Cell,Ward 22 - Palasia,Indore,2026-10-31T02:44:43,closed,0
+CMP-0841,"Main road par bade gaddhe hain, chalna mushkil ho gaya hai.",roads,PWD,Ward 3 - Civil Lines,Jabalpur,2026-10-31T02:24:15,open,0
+CMP-0366,"Pani nahi aa raha hai subah se, tankar bhi nahi aaya.",water,Municipal Water Works,Ward 4 - Kolar,Bhopal,2026-10-31T01:24:45,in_progress,0
+CMP-0458,बारिश के कारण सड़क पर जलभराव की समस्या बनी हुई है।,roads,PWD,Ward 14 - Govindpura,Bhopal,2026-10-31T00:32:05,closed,0
+CMP-0647,पिछले कई दिनों से बिजली की अघोषित कटौती हो रही है।,electricity,DISCOM,Ward 1 - Arera,Bhopal,2026-10-30T23:28:06,closed,0
+CMP-0189,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है। Call 9800028894 for update.,ration,Food & Civil Supplies,Ward 4 - Kolar,Bhopal,2026-10-30T23:09:28,in_progress,1
+CMP-0233,"Vidhwa pension ruki hui hai, office ke chakkar lagane pad rahe hain.",pension,Treasury Pension Cell,Ward 25 - Rau,Indore,2026-10-30T21:44:32,reopened,1
+CMP-0326,खुदाई के बाद सड़क की मरम्मत नहीं की गई है।,roads,PWD,Ward 12 - Vijay Nagar,Indore,2026-10-30T21:29:59,in_progress,0
+CMP-0532,खुदाई के बाद सड़क की मरम्मत नहीं की गई है।,roads,Municipal Works,Ward 12 - Vijay Nagar,Indore,2026-10-30T19:31:53,closed,0
+CMP-0873,Dug-up road for cable work has not been repaired for a month.,roads,PWD,Ward 12 - Vijay Nagar,Indore,2026-10-30T19:31:52,open,0
+CMP-0930,मुख्य सड़क पर बड़े गड्ढे हो गए हैं जिससे दुर्घटना का खतरा है।,roads,Municipal Works,Ward 1 - Arera,Bhopal,2026-10-30T13:18:45,closed,0
+CMP-0586,Street lights in the ward have not been working for a week.,electricity,DISCOM,Ward 3 - Civil Lines,Jabalpur,2026-10-30T12:42:40,in_progress,0
+CMP-0949,Tap water pressure is extremely low and muddy water is coming.,water,Municipal Water Works,Ward 25 - Rau,Indore,2026-10-30T12:19:50,closed,0
+CMP-0266,राशन दुकान की ई-पॉस मशीन बार-बार खराब हो रही है।,ration,Food & Civil Supplies,Ward 8 - Wright Town,Jabalpur,2026-10-30T08:36:36,closed,0
+CMP-0605,खुदाई के बाद सड़क की मरम्मत नहीं की गई है।,roads,Municipal Works,Ward 7 - TT Nagar,Bhopal,2026-10-30T08:34:49,closed,0
+CMP-0303,Monthly wheat and rice quota was not distributed this month.,ration,Food & Civil Supplies,Ward 12 - Vijay Nagar,Indore,2026-10-30T07:41:34,open,0
+CMP-0587,पिछले तीन दिनों से नल में पानी नहीं आ रहा है।,water,PHED,Ward 14 - Govindpura,Bhopal,2026-10-30T06:09:41,open,0
+CMP-0925,विधवा पेंशन बिना किसी सूचना के रोक दी गई है।,pension,Social Welfare Dept,Ward 15 - Garha,Jabalpur,2026-10-30T03:48:08,closed,0
+CMP-0451,No water supply in our ward for the past three days.,water,PHED,Ward 14 - Govindpura,Bhopal,2026-10-30T00:42:08,open,0
+CMP-0569,"Transformer se spark aa raha hai, complaint par action nahi hua.",electricity,State Electricity Board,Ward 3 - Civil Lines,Jabalpur,2026-10-29T23:20:23,open,0
+CMP-0814,Frequent unscheduled power cuts lasting 5 to 6 hours daily.,electricity,DISCOM,Ward 19 - Rajwada,Indore,2026-10-29T15:57:55,closed,0
+CMP-0163,Sadak khudi padi hai aur mitti se dhool ud rahi hai.,roads,PWD,Ward 25 - Rau,Indore,2026-10-29T15:05:31,closed,0
+CMP-0666,Disability pension stopped suddenly without any notice.,pension,Social Welfare Dept,Ward 12 - Vijay Nagar,Indore,2026-10-29T14:37:20,open,0
+CMP-0762,बारिश के कारण सड़क पर जलभराव की समस्या बनी हुई है।,roads,PWD,Ward 15 - Garha,Jabalpur,2026-10-29T14:36:01,closed,0
+CMP-0490,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है।,ration,Food & Civil Supplies,Ward 8 - Wright Town,Jabalpur,2026-10-29T13:00:47,closed,0
+CMP-0880,Raat ko baar baar light jaati hai aur street light band hai. Reply on fariq31@example.com.,electricity,DISCOM,Ward 15 - Garha,Jabalpur,2026-10-29T11:08:42,closed,0
+CMP-0942,मुख्य सड़क पर बड़े गड्ढे हो गए हैं जिससे दुर्घटना का खतरा है।,roads,PWD,Ward 25 - Rau,Indore,2026-10-29T06:46:13,closed,0
+CMP-0316,"Bijli subah se gayi hui hai, transformer kharab hai.",electricity,State Electricity Board,Ward 12 - Vijay Nagar,Indore,2026-10-29T00:52:57,in_progress,0
+CMP-0358,Ration dukaan samay par nahi khulti aur gehu chawal nahi mila.,ration,Food & Civil Supplies,Ward 1 - Arera,Bhopal,2026-10-28T18:29:30,closed,1
+CMP-0494,Voltage fluctuation is damaging household appliances.,electricity,DISCOM,Ward 12 - Vijay Nagar,Indore,2026-10-28T16:00:44,closed,0
+CMP-0746,Voltage fluctuation is damaging household appliances.,electricity,DISCOM,Ward 19 - Rajwada,Indore,2026-10-28T14:13:10,closed,0
+CMP-0599,Pension portal par approved dikhata hai par paisa nahi aaya.,pension,Treasury Pension Cell,Ward 7 - TT Nagar,Bhopal,2026-10-28T14:07:57,closed,0
+CMP-0203,"Baarish ke baad sadak par pani bhar jata hai, repair nahi hui.",roads,Municipal Works,Ward 3 - Civil Lines,Jabalpur,2026-10-28T10:17:15,in_progress,1
+CMP-0127,पिछले कई दिनों से बिजली की अघोषित कटौती हो रही है।,electricity,DISCOM,Ward 8 - Wright Town,Jabalpur,2026-10-28T09:00:57,closed,0
+CMP-0766,पिछले तीन महीने से वृद्धावस्था पेंशन खाते में नहीं आई है।,pension,Social Welfare Dept,Ward 7 - TT Nagar,Bhopal,2026-10-28T06:18:50,in_progress,0
+CMP-0693,पिछले तीन दिनों से नल में पानी नहीं आ रहा है।,water,Municipal Water Works,Ward 1 - Arera,Bhopal,2026-10-28T06:16:11,closed,0
+CMP-0497,सुबह की सप्लाई में पानी बहुत कम दबाव से आ रहा है।,water,PHED,Ward 3 - Civil Lines,Jabalpur,2026-10-28T05:58:14,closed,0
+CMP-0221,मुख्य सड़क पर बड़े गड्ढे हो गए हैं जिससे दुर्घटना का खतरा है।,roads,PWD,Ward 25 - Rau,Indore,2026-10-28T05:35:59,in_progress,0
+CMP-0554,खुदाई के बाद सड़क की मरम्मत नहीं की गई है।,roads,Municipal Works,Ward 1 - Arera,Bhopal,2026-10-28T03:52:46,in_progress,0
+CMP-0704,Dug-up road for cable work has not been repaired for a month.,roads,Municipal Works,Ward 3 - Civil Lines,Jabalpur,2026-10-27T22:27:38,closed,0
+CMP-0460,"Baarish ke baad sadak par pani bhar jata hai, repair nahi hui.",roads,PWD,Ward 12 - Vijay Nagar,Indore,2026-10-27T19:43:47,closed,0
+CMP-0432,खुदाई के बाद सड़क की मरम्मत नहीं की गई है।,roads,Municipal Works,Ward 14 - Govindpura,Bhopal,2026-10-27T14:22:35,closed,0
+CMP-0720,सुबह की सप्लाई में पानी बहुत कम दबाव से आ रहा है।,water,PHED,Ward 22 - Palasia,Indore,2026-10-27T13:00:01,closed,0
+CMP-0578,Raat ko baar baar light jaati hai aur street light band hai. Call 9800071122 for update.,electricity,DISCOM,Ward 7 - TT Nagar,Bhopal,2026-10-27T11:35:15,closed,1
+CMP-0516,Old age pension has not been credited for the last three months.,pension,Treasury Pension Cell,Ward 22 - Palasia,Indore,2026-10-27T10:51:57,open,0
+CMP-0682,पिछले कई दिनों से बिजली की अघोषित कटौती हो रही है।,electricity,DISCOM,Ward 12 - Vijay Nagar,Indore,2026-10-27T10:33:50,reopened,1
+CMP-0635,राशन दुकान की ई-पॉस मशीन बार-बार खराब हो रही है। Call 9800018993 for update.,ration,Food & Civil Supplies,Ward 22 - Palasia,Indore,2026-10-27T08:34:19,closed,0
+CMP-0463,Tap water pressure is extremely low and muddy water is coming. Reply on issaconi@example.com.,water,PHED,Ward 8 - Wright Town,Jabalpur,2026-10-27T08:30:59,closed,0
+CMP-0214,Vridhavastha pension 3 mahine se khate mein nahi aayi hai.,pension,Social Welfare Dept,Ward 14 - Govindpura,Bhopal,2026-10-27T08:08:09,in_progress,0
+CMP-0551,Road surface is broken and waterlogged after light rain.,roads,PWD,Ward 3 - Civil Lines,Jabalpur,2026-10-27T07:41:41,closed,0
+CMP-0511,"Transformer se spark aa raha hai, complaint par action nahi hua.",electricity,State Electricity Board,Ward 25 - Rau,Indore,2026-10-27T07:25:11,open,0
+CMP-0435,No water supply in our ward for the past three days.,water,PHED,Ward 1 - Arera,Bhopal,2026-10-27T06:43:26,reopened,1
+CMP-0768,Dug-up road for cable work has not been repaired for a month.,roads,PWD,Ward 14 - Govindpura,Bhopal,2026-10-27T05:12:07,in_progress,1
+CMP-0239,वोल्टेज बहुत कम ज्यादा हो रहा है जिससे उपकरण खराब हो रहे हैं।,electricity,State Electricity Board,Ward 22 - Palasia,Indore,2026-10-27T04:33:10,open,0
+CMP-0619,Ration dukaan samay par nahi khulti aur gehu chawal nahi mila.,ration,Food & Civil Supplies,Ward 8 - Wright Town,Jabalpur,2026-10-27T02:04:09,closed,0
+CMP-0400,पिछले कई दिनों से बिजली की अघोषित कटौती हो रही है। Call 9800038153 for update.,electricity,DISCOM,Ward 25 - Rau,Indore,2026-10-26T23:45:17,closed,0
+CMP-0837,"Transformer se spark aa raha hai, complaint par action nahi hua.",electricity,State Electricity Board,Ward 1 - Arera,Bhopal,2026-10-26T22:29:05,closed,0
+CMP-0245,पिछले तीन दिनों से नल में पानी नहीं आ रहा है।,water,PHED,Ward 8 - Wright Town,Jabalpur,2026-10-26T21:03:09,closed,0
+CMP-0251,Monthly wheat and rice quota was not distributed this month.,ration,Food & Civil Supplies,Ward 7 - TT Nagar,Bhopal,2026-10-26T19:40:05,open,0
+CMP-0171,Raat ko baar baar light jaati hai aur street light band hai.,electricity,State Electricity Board,Ward 12 - Vijay Nagar,Indore,2026-10-26T19:39:50,open,0
+CMP-0707,"Vidhwa pension ruki hui hai, office ke chakkar lagane pad rahe hain. Reply on radhakrishnanfarhan@example.com.",pension,Treasury Pension Cell,Ward 4 - Kolar,Bhopal,2026-10-26T19:23:40,closed,0
+CMP-0968,Monthly wheat and rice quota was not distributed this month.,ration,Food & Civil Supplies,Ward 20 - Adhartal,Jabalpur,2026-10-26T16:33:55,closed,1
+CMP-0255,Disability pension stopped suddenly without any notice.,pension,Social Welfare Dept,Ward 7 - TT Nagar,Bhopal,2026-10-26T16:29:33,open,0
+CMP-0764,"Main road par bade gaddhe hain, chalna mushkil ho gaya hai.",roads,Municipal Works,Ward 3 - Civil Lines,Jabalpur,2026-10-26T15:44:32,in_progress,0
+CMP-0624,सुबह की सप्लाई में पानी बहुत कम दबाव से आ रहा है।,water,PHED,Ward 12 - Vijay Nagar,Indore,2026-10-26T14:59:11,closed,0
+CMP-0896,Voltage fluctuation is damaging household appliances.,electricity,State Electricity Board,Ward 4 - Kolar,Bhopal,2026-10-26T14:18:34,in_progress,0
+CMP-0565,Ration card me naam hone ke baad bhi anaj kam diya ja raha hai.,ration,Food & Civil Supplies,Ward 15 - Garha,Jabalpur,2026-10-26T11:44:28,closed,0
+CMP-0172,बारिश के कारण सड़क पर जलभराव की समस्या बनी हुई है।,roads,PWD,Ward 3 - Civil Lines,Jabalpur,2026-10-26T10:37:49,in_progress,0
+CMP-0246,वोल्टेज बहुत कम ज्यादा हो रहा है जिससे उपकरण खराब हो रहे हैं।,electricity,DISCOM,Ward 19 - Rajwada,Indore,2026-10-26T05:19:08,closed,0
+CMP-0375,पिछले तीन दिनों से नल में पानी नहीं आ रहा है।,water,Municipal Water Works,Ward 19 - Rajwada,Indore,2026-10-26T05:05:04,closed,0
+CMP-0617,वार्ड की स्ट्रीट लाइटें एक सप्ताह से बंद पड़ी हैं।,electricity,DISCOM,Ward 25 - Rau,Indore,2026-10-26T03:07:48,closed,0
+CMP-0576,"Main road par bade gaddhe hain, chalna mushkil ho gaya hai.",roads,PWD,Ward 8 - Wright Town,Jabalpur,2026-10-26T02:21:06,closed,0
+CMP-0922,Deep potholes on the main ward road are causing accidents.,roads,PWD,Ward 3 - Civil Lines,Jabalpur,2026-10-26T02:20:44,closed,0
+CMP-0232,उचित मूल्य की दुकान समय पर नहीं खुलती और राशन नहीं मिल रहा है।,ration,Food & Civil Supplies,Ward 25 - Rau,Indore,2026-10-26T02:20:16,closed,0
+CMP-0220,Tap water pressure is extremely low and muddy water is coming.,water,Municipal Water Works,Ward 19 - Rajwada,Indore,2026-10-26T00:34:45,closed,0
+CMP-0248,Pension portal par approved dikhata hai par paisa nahi aaya.,pension,Treasury Pension Cell,Ward 3 - Civil Lines,Jabalpur,2026-10-25T22:24:27,closed,0
+CMP-0961,Vridhavastha pension 3 mahine se khate mein nahi aayi hai.,pension,Treasury Pension Cell,Ward 15 - Garha,Jabalpur,2026-10-25T19:14:34,closed,0
+CMP-0691,Pension portal par approved dikhata hai par paisa nahi aaya.,pension,Treasury Pension Cell,Ward 7 - TT Nagar,Bhopal,2026-10-25T17:45:03,closed,0
+CMP-0583,"Bijli subah se gayi hui hai, transformer kharab hai.",electricity,State Electricity Board,Ward 15 - Garha,Jabalpur,2026-10-25T16:47:52,closed,0
+CMP-0642,Dug-up road for cable work has not been repaired for a month.,roads,Municipal Works,Ward 4 - Kolar,Bhopal,2026-10-25T16:26:50,closed,0
+CMP-0437,"Vidhwa pension ruki hui hai, office ke chakkar lagane pad rahe hain.",pension,Social Welfare Dept,Ward 3 - Civil Lines,Jabalpur,2026-10-25T13:25:11,closed,0
+CMP-0843,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है।,pension,Treasury Pension Cell,Ward 4 - Kolar,Bhopal,2026-10-25T09:16:52,in_progress,0
+CMP-0598,"Pani nahi aa raha hai subah se, tankar bhi nahi aaya.",water,Municipal Water Works,Ward 12 - Vijay Nagar,Indore,2026-10-25T08:25:29,closed,0
+CMP-0981,पेयजल पाइपलाइन में लीकेज के कारण गंदा पानी आ रहा है।,water,PHED,Ward 15 - Garha,Jabalpur,2026-10-25T04:19:19,closed,0
+CMP-0748,Raat ko baar baar light jaati hai aur street light band hai. Call 9800075225 for update.,electricity,State Electricity Board,Ward 1 - Arera,Bhopal,2026-10-25T04:02:26,closed,0
+CMP-0538,Disability pension stopped suddenly without any notice.,pension,Social Welfare Dept,Ward 12 - Vijay Nagar,Indore,2026-10-25T03:41:55,closed,0
+CMP-0796,विधवा पेंशन बिना किसी सूचना के रोक दी गई है।,pension,Treasury Pension Cell,Ward 22 - Palasia,Indore,2026-10-25T03:02:58,closed,0
+CMP-0842,"Vidhwa pension ruki hui hai, office ke chakkar lagane pad rahe hain.",pension,Social Welfare Dept,Ward 4 - Kolar,Bhopal,2026-10-24T21:22:17,open,0
+CMP-0267,Dug-up road for cable work has not been repaired for a month.,roads,PWD,Ward 14 - Govindpura,Bhopal,2026-10-24T20:20:21,closed,0
+CMP-0447,Road surface is broken and waterlogged after light rain.,roads,PWD,Ward 4 - Kolar,Bhopal,2026-10-24T19:15:02,closed,0
+CMP-0988,राशन दुकान की ई-पॉस मशीन बार-बार खराब हो रही है।,ration,Food & Civil Supplies,Ward 3 - Civil Lines,Jabalpur,2026-10-24T17:57:42,closed,1
+CMP-0399,Voltage fluctuation is damaging household appliances.,electricity,State Electricity Board,Ward 22 - Palasia,Indore,2026-10-24T17:40:21,closed,0
+CMP-0468,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है।,pension,Treasury Pension Cell,Ward 14 - Govindpura,Bhopal,2026-10-24T16:14:28,in_progress,0
+CMP-0834,"Nal mein ganda pani aa raha hai, supply band hai.",water,PHED,Ward 7 - TT Nagar,Bhopal,2026-10-24T13:29:42,closed,0
+CMP-0860,Monthly wheat and rice quota was not distributed this month.,ration,Food & Civil Supplies,Ward 20 - Adhartal,Jabalpur,2026-10-24T12:25:41,closed,0
+CMP-0709,पिछले तीन महीने से वृद्धावस्था पेंशन खाते में नहीं आई है।,pension,Social Welfare Dept,Ward 1 - Arera,Bhopal,2026-10-24T11:43:48,closed,0
+CMP-0175,विधवा पेंशन बिना किसी सूचना के रोक दी गई है।,pension,Treasury Pension Cell,Ward 22 - Palasia,Indore,2026-10-24T10:26:15,closed,0
+CMP-0871,Sadak khudi padi hai aur mitti se dhool ud rahi hai.,roads,Municipal Works,Ward 12 - Vijay Nagar,Indore,2026-10-24T10:18:14,closed,0
+CMP-0808,Ration dukaan samay par nahi khulti aur gehu chawal nahi mila.,ration,Food & Civil Supplies,Ward 20 - Adhartal,Jabalpur,2026-10-24T06:25:11,closed,0
+CMP-0321,Old age pension has not been credited for the last three months.,pension,Treasury Pension Cell,Ward 14 - Govindpura,Bhopal,2026-10-24T05:53:14,open,0
+CMP-0790,खुदाई के बाद सड़क की मरम्मत नहीं की गई है।,roads,PWD,Ward 4 - Kolar,Bhopal,2026-10-24T05:17:03,in_progress,0
+CMP-0481,Widow pension status shows approved but bank transfer is pending.,pension,Social Welfare Dept,Ward 14 - Govindpura,Bhopal,2026-10-24T03:26:10,closed,0
+CMP-0524,बारिश के कारण सड़क पर जलभराव की समस्या बनी हुई है।,roads,Municipal Works,Ward 12 - Vijay Nagar,Indore,2026-10-24T01:44:06,closed,0
+CMP-0881,सुबह की सप्लाई में पानी बहुत कम दबाव से आ रहा है।,water,Municipal Water Works,Ward 8 - Wright Town,Jabalpur,2026-10-24T01:02:14,closed,0
+CMP-0296,"Vidhwa pension ruki hui hai, office ke chakkar lagane pad rahe hain.",pension,Treasury Pension Cell,Ward 12 - Vijay Nagar,Indore,2026-10-24T00:10:51,closed,0
+CMP-0160,खुदाई के बाद सड़क की मरम्मत नहीं की गई है।,roads,PWD,Ward 20 - Adhartal,Jabalpur,2026-10-23T20:43:22,in_progress,0
+CMP-0845,"Nal mein ganda pani aa raha hai, supply band hai.",water,Municipal Water Works,Ward 1 - Arera,Bhopal,2026-10-23T19:55:40,closed,0
+CMP-0878,"Vidhwa pension ruki hui hai, office ke chakkar lagane pad rahe hain.",pension,Treasury Pension Cell,Ward 19 - Rajwada,Indore,2026-10-23T16:29:46,reopened,1
+CMP-0547,Biometric POS machine at ration shop is failing repeatedly.,ration,Food & Civil Supplies,Ward 22 - Palasia,Indore,2026-10-23T14:11:18,reopened,1
+CMP-0622,सुबह की सप्लाई में पानी बहुत कम दबाव से आ रहा है।,water,PHED,Ward 15 - Garha,Jabalpur,2026-10-23T13:38:01,open,0
+CMP-0231,Deep potholes on the main ward road are causing accidents.,roads,PWD,Ward 8 - Wright Town,Jabalpur,2026-10-23T12:26:24,open,0
+CMP-0485,Ration dukaan samay par nahi khulti aur gehu chawal nahi mila.,ration,Food & Civil Supplies,Ward 8 - Wright Town,Jabalpur,2026-10-23T11:07:52,in_progress,0
+CMP-0513,वोल्टेज बहुत कम ज्यादा हो रहा है जिससे उपकरण खराब हो रहे हैं। Reply on arunima23@example.com.,electricity,DISCOM,Ward 12 - Vijay Nagar,Indore,2026-10-23T10:14:30,closed,0
+CMP-0840,"Nal mein ganda pani aa raha hai, supply band hai.",water,Municipal Water Works,Ward 20 - Adhartal,Jabalpur,2026-10-23T09:59:56,open,0
+CMP-0341,Pension portal par approved dikhata hai par paisa nahi aaya.,pension,Treasury Pension Cell,Ward 7 - TT Nagar,Bhopal,2026-10-23T07:26:18,closed,0
+CMP-0986,Road surface is broken and waterlogged after light rain.,roads,Municipal Works,Ward 8 - Wright Town,Jabalpur,2026-10-23T07:18:08,open,0
+CMP-0890,"Is mahine ka ration abhi tak nahi mila, machine kharab bata rahe hain.",ration,Food & Civil Supplies,Ward 4 - Kolar,Bhopal,2026-10-23T07:02:12,in_progress,0
+CMP-0360,Ration card me naam hone ke baad bhi anaj kam diya ja raha hai.,ration,Food & Civil Supplies,Ward 3 - Civil Lines,Jabalpur,2026-10-23T05:53:31,reopened,1
+CMP-0128,विधवा पेंशन बिना किसी सूचना के रोक दी गई है।,pension,Social Welfare Dept,Ward 8 - Wright Town,Jabalpur,2026-10-23T05:45:05,closed,0
+CMP-0425,Street lights in the ward have not been working for a week. Call 9800072496 for update.,electricity,DISCOM,Ward 22 - Palasia,Indore,2026-10-23T04:37:43,closed,0
+CMP-0147,Road surface is broken and waterlogged after light rain.,roads,PWD,Ward 7 - TT Nagar,Bhopal,2026-10-23T00:22:24,reopened,1
+CMP-0364,Old age pension has not been credited for the last three months. Call 9800082305 for update.,pension,Treasury Pension Cell,Ward 25 - Rau,Indore,2026-10-22T23:09:28,closed,0
+CMP-0519,Disability pension stopped suddenly without any notice.,pension,Treasury Pension Cell,Ward 22 - Palasia,Indore,2026-10-22T21:21:49,reopened,1
+CMP-0788,पेयजल पाइपलाइन में लीकेज के कारण गंदा पानी आ रहा है।,water,Municipal Water Works,Ward 7 - TT Nagar,Bhopal,2026-10-22T20:51:29,open,0
+CMP-0277,"Nal mein ganda pani aa raha hai, supply band hai.",water,Municipal Water Works,Ward 19 - Rajwada,Indore,2026-10-22T20:48:13,closed,0
+CMP-0631,मुख्य सड़क पर बड़े गड्ढे हो गए हैं जिससे दुर्घटना का खतरा है।,roads,Municipal Works,Ward 4 - Kolar,Bhopal,2026-10-22T20:27:34,open,0
+CMP-0536,Old age pension has not been credited for the last three months.,pension,Social Welfare Dept,Ward 1 - Arera,Bhopal,2026-10-22T19:17:26,closed,0
+CMP-0951,No water supply in our ward for the past three days.,water,PHED,Ward 20 - Adhartal,Jabalpur,2026-10-22T18:55:32,closed,0
+CMP-0413,मुख्य सड़क पर बड़े गड्ढे हो गए हैं जिससे दुर्घटना का खतरा है।,roads,PWD,Ward 20 - Adhartal,Jabalpur,2026-10-22T18:55:14,in_progress,0
+CMP-0812,"Baarish ke baad sadak par pani bhar jata hai, repair nahi hui.",roads,Municipal Works,Ward 12 - Vijay Nagar,Indore,2026-10-22T18:38:29,in_progress,0
+CMP-0665,Ward mein 4 din se pani ki supply bilkul band hai.,water,Municipal Water Works,Ward 1 - Arera,Bhopal,2026-10-22T17:01:00,reopened,1
+CMP-0823,"Nal mein ganda pani aa raha hai, supply band hai.",water,Municipal Water Works,Ward 1 - Arera,Bhopal,2026-10-22T15:29:42,in_progress,0
+CMP-0679,"Pani nahi aa raha hai subah se, tankar bhi nahi aaya.",water,Municipal Water Works,Ward 3 - Civil Lines,Jabalpur,2026-10-22T13:28:34,reopened,1
+CMP-0905,Tap water pressure is extremely low and muddy water is coming.,water,PHED,Ward 12 - Vijay Nagar,Indore,2026-10-22T11:12:10,open,0
+CMP-0608,वोल्टेज बहुत कम ज्यादा हो रहा है जिससे उपकरण खराब हो रहे हैं।,electricity,State Electricity Board,Ward 1 - Arera,Bhopal,2026-10-22T09:45:51,closed,1
+CMP-0329,Drinking water pipeline is leaking heavily near the main crossing.,water,Municipal Water Works,Ward 22 - Palasia,Indore,2026-10-22T08:47:56,closed,0
+CMP-0863,Sadak khudi padi hai aur mitti se dhool ud rahi hai.,roads,PWD,Ward 25 - Rau,Indore,2026-10-22T07:50:56,open,0
+CMP-0279,पिछले तीन दिनों से नल में पानी नहीं आ रहा है।,water,PHED,Ward 4 - Kolar,Bhopal,2026-10-22T06:01:21,reopened,1
+CMP-0882,Monthly wheat and rice quota was not distributed this month.,ration,Food & Civil Supplies,Ward 15 - Garha,Jabalpur,2026-10-22T05:29:03,closed,0
+CMP-0945,Monthly wheat and rice quota was not distributed this month.,ration,Food & Civil Supplies,Ward 19 - Rajwada,Indore,2026-10-22T05:19:10,closed,0
+CMP-0444,Tap water pressure is extremely low and muddy water is coming.,water,PHED,Ward 8 - Wright Town,Jabalpur,2026-10-22T01:47:38,closed,0
+CMP-0932,Ward mein 4 din se pani ki supply bilkul band hai.,water,Municipal Water Works,Ward 20 - Adhartal,Jabalpur,2026-10-22T00:22:02,closed,0
+CMP-0196,Biometric POS machine at ration shop is failing repeatedly.,ration,Food & Civil Supplies,Ward 12 - Vijay Nagar,Indore,2026-10-21T20:46:04,reopened,1
+CMP-0280,वार्ड की स्ट्रीट लाइटें एक सप्ताह से बंद पड़ी हैं। Reply on chahalpahal@example.com.,electricity,DISCOM,Ward 8 - Wright Town,Jabalpur,2026-10-21T20:04:46,closed,0
+CMP-0920,Biometric POS machine at ration shop is failing repeatedly.,ration,Food & Civil Supplies,Ward 8 - Wright Town,Jabalpur,2026-10-21T18:28:23,open,0
+CMP-0336,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है।,ration,Food & Civil Supplies,Ward 4 - Kolar,Bhopal,2026-10-21T16:54:08,in_progress,0
+CMP-0334,Street lights in the ward have not been working for a week.,electricity,State Electricity Board,Ward 14 - Govindpura,Bhopal,2026-10-21T16:50:06,closed,0
+CMP-0658,Dug-up road for cable work has not been repaired for a month.,roads,Municipal Works,Ward 25 - Rau,Indore,2026-10-21T16:09:02,closed,0
+CMP-0979,Tap water pressure is extremely low and muddy water is coming.,water,PHED,Ward 12 - Vijay Nagar,Indore,2026-10-21T15:26:15,in_progress,0
+CMP-0194,Biometric POS machine at ration shop is failing repeatedly.,ration,Food & Civil Supplies,Ward 8 - Wright Town,Jabalpur,2026-10-21T14:44:05,open,0
+CMP-0643,"Bijli subah se gayi hui hai, transformer kharab hai.",electricity,DISCOM,Ward 20 - Adhartal,Jabalpur,2026-10-21T12:51:10,closed,0
+CMP-0368,Street lights in the ward have not been working for a week.,electricity,DISCOM,Ward 12 - Vijay Nagar,Indore,2026-10-21T11:30:27,closed,0
+CMP-0941,"Bijli subah se gayi hui hai, transformer kharab hai.",electricity,DISCOM,Ward 12 - Vijay Nagar,Indore,2026-10-21T07:27:23,closed,0
+CMP-0686,"Transformer se spark aa raha hai, complaint par action nahi hua.",electricity,State Electricity Board,Ward 1 - Arera,Bhopal,2026-10-21T04:00:27,in_progress,0
+CMP-0741,Disability pension stopped suddenly without any notice.,pension,Treasury Pension Cell,Ward 1 - Arera,Bhopal,2026-10-21T02:59:42,closed,0
+CMP-0149,"Pani nahi aa raha hai subah se, tankar bhi nahi aaya.",water,Municipal Water Works,Ward 8 - Wright Town,Jabalpur,2026-10-21T02:02:33,in_progress,0
+CMP-0903,Tap water pressure is extremely low and muddy water is coming.,water,Municipal Water Works,Ward 22 - Palasia,Indore,2026-10-21T01:44:57,open,0
+CMP-0874,Voltage fluctuation is damaging household appliances.,electricity,DISCOM,Ward 20 - Adhartal,Jabalpur,2026-10-20T22:48:36,closed,0
+CMP-0857,पिछले तीन महीने से वृद्धावस्था पेंशन खाते में नहीं आई है।,pension,Social Welfare Dept,Ward 1 - Arera,Bhopal,2026-10-20T22:22:38,closed,0
+CMP-0392,Deep potholes on the main ward road are causing accidents.,roads,Municipal Works,Ward 7 - TT Nagar,Bhopal,2026-10-20T21:04:18,reopened,1
+CMP-0828,Street lights in the ward have not been working for a week.,electricity,State Electricity Board,Ward 12 - Vijay Nagar,Indore,2026-10-20T18:27:25,closed,0
+CMP-0145,Deep potholes on the main ward road are causing accidents.,roads,PWD,Ward 14 - Govindpura,Bhopal,2026-10-20T17:08:51,closed,0
+CMP-0535,Deep potholes on the main ward road are causing accidents.,roads,Municipal Works,Ward 20 - Adhartal,Jabalpur,2026-10-20T16:39:11,in_progress,0
+CMP-0162,Disability pension stopped suddenly without any notice.,pension,Treasury Pension Cell,Ward 12 - Vijay Nagar,Indore,2026-10-20T16:14:47,closed,0
+CMP-0909,Biometric POS machine at ration shop is failing repeatedly.,ration,Food & Civil Supplies,Ward 19 - Rajwada,Indore,2026-10-20T15:12:58,closed,0
+CMP-0424,"Baarish ke baad sadak par pani bhar jata hai, repair nahi hui.",roads,PWD,Ward 4 - Kolar,Bhopal,2026-10-20T11:36:06,closed,0
+CMP-0634,Dug-up road for cable work has not been repaired for a month.,roads,Municipal Works,Ward 14 - Govindpura,Bhopal,2026-10-20T11:03:49,in_progress,0
+CMP-0252,वोल्टेज बहुत कम ज्यादा हो रहा है जिससे उपकरण खराब हो रहे हैं।,electricity,State Electricity Board,Ward 15 - Garha,Jabalpur,2026-10-20T08:27:03,closed,0
+CMP-0540,Raat ko baar baar light jaati hai aur street light band hai.,electricity,State Electricity Board,Ward 19 - Rajwada,Indore,2026-10-20T07:34:42,in_progress,0
+CMP-0473,Pension portal par approved dikhata hai par paisa nahi aaya.,pension,Social Welfare Dept,Ward 1 - Arera,Bhopal,2026-10-20T07:33:19,open,0
+CMP-0363,Frequent unscheduled power cuts lasting 5 to 6 hours daily.,electricity,State Electricity Board,Ward 4 - Kolar,Bhopal,2026-10-20T02:12:11,closed,0
+CMP-0936,Sadak khudi padi hai aur mitti se dhool ud rahi hai.,roads,Municipal Works,Ward 12 - Vijay Nagar,Indore,2026-10-20T00:32:00,closed,0
+CMP-0758,Vridhavastha pension 3 mahine se khate mein nahi aayi hai. Call 9800013143 for update.,pension,Treasury Pension Cell,Ward 14 - Govindpura,Bhopal,2026-10-20T00:09:43,open,0
+CMP-0574,मुख्य सड़क पर बड़े गड्ढे हो गए हैं जिससे दुर्घटना का खतरा है।,roads,Municipal Works,Ward 20 - Adhartal,Jabalpur,2026-10-19T23:14:22,reopened,1
+CMP-0259,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है।,pension,Treasury Pension Cell,Ward 4 - Kolar,Bhopal,2026-10-19T20:06:36,closed,0
+CMP-0349,खुदाई के बाद सड़क की मरम्मत नहीं की गई है।,roads,Municipal Works,Ward 15 - Garha,Jabalpur,2026-10-19T14:41:31,closed,0
+CMP-0328,"Main road par bade gaddhe hain, chalna mushkil ho gaya hai.",roads,Municipal Works,Ward 8 - Wright Town,Jabalpur,2026-10-19T10:52:29,in_progress,0
+CMP-0124,Vridhavastha pension 3 mahine se khate mein nahi aayi hai.,pension,Social Welfare Dept,Ward 15 - Garha,Jabalpur,2026-10-19T08:32:53,reopened,1
+CMP-0991,"Is mahine ka ration abhi tak nahi mila, machine kharab bata rahe hain.",ration,Food & Civil Supplies,Ward 15 - Garha,Jabalpur,2026-10-19T07:16:51,open,0
+CMP-0836,Sadak khudi padi hai aur mitti se dhool ud rahi hai.,roads,PWD,Ward 20 - Adhartal,Jabalpur,2026-10-19T05:53:13,closed,1
+CMP-0826,मुख्य सड़क पर बड़े गड्ढे हो गए हैं जिससे दुर्घटना का खतरा है।,roads,PWD,Ward 19 - Rajwada,Indore,2026-10-19T01:35:47,closed,0
+CMP-0771,वार्ड की स्ट्रीट लाइटें एक सप्ताह से बंद पड़ी हैं।,electricity,DISCOM,Ward 14 - Govindpura,Bhopal,2026-10-19T01:08:44,closed,1
+CMP-0697,सुबह की सप्लाई में पानी बहुत कम दबाव से आ रहा है।,water,PHED,Ward 4 - Kolar,Bhopal,2026-10-19T00:16:47,closed,0
+CMP-0517,बारिश के कारण सड़क पर जलभराव की समस्या बनी हुई है।,roads,Municipal Works,Ward 12 - Vijay Nagar,Indore,2026-10-18T22:22:47,open,0
+CMP-0278,Ration card me naam hone ke baad bhi anaj kam diya ja raha hai.,ration,Food & Civil Supplies,Ward 1 - Arera,Bhopal,2026-10-18T21:54:53,closed,1
+CMP-0897,Sadak khudi padi hai aur mitti se dhool ud rahi hai.,roads,Municipal Works,Ward 12 - Vijay Nagar,Indore,2026-10-18T21:05:37,in_progress,0
+CMP-0680,वोल्टेज बहुत कम ज्यादा हो रहा है जिससे उपकरण खराब हो रहे हैं।,electricity,State Electricity Board,Ward 15 - Garha,Jabalpur,2026-10-18T19:51:57,closed,0
+CMP-0112,"Baarish ke baad sadak par pani bhar jata hai, repair nahi hui.",roads,Municipal Works,Ward 14 - Govindpura,Bhopal,2026-10-18T18:31:51,in_progress,0
+CMP-0223,Ration card me naam hone ke baad bhi anaj kam diya ja raha hai.,ration,Food & Civil Supplies,Ward 22 - Palasia,Indore,2026-10-18T17:53:07,closed,0
+CMP-0799,सुबह की सप्लाई में पानी बहुत कम दबाव से आ रहा है।,water,Municipal Water Works,Ward 7 - TT Nagar,Bhopal,2026-10-18T17:03:37,closed,0
+CMP-0607,"Transformer se spark aa raha hai, complaint par action nahi hua.",electricity,State Electricity Board,Ward 20 - Adhartal,Jabalpur,2026-10-18T14:26:27,closed,0
+CMP-0450,राशन दुकान की ई-पॉस मशीन बार-बार खराब हो रही है।,ration,Food & Civil Supplies,Ward 14 - Govindpura,Bhopal,2026-10-18T13:46:49,closed,1
+CMP-0744,Street lights in the ward have not been working for a week.,electricity,State Electricity Board,Ward 20 - Adhartal,Jabalpur,2026-10-18T12:37:47,open,0
+CMP-0270,Ward mein 4 din se pani ki supply bilkul band hai.,water,Municipal Water Works,Ward 8 - Wright Town,Jabalpur,2026-10-18T09:51:29,closed,0
+CMP-0283,पेयजल पाइपलाइन में लीकेज के कारण गंदा पानी आ रहा है।,water,PHED,Ward 1 - Arera,Bhopal,2026-10-18T09:09:20,closed,0
+CMP-0104,No water supply in our ward for the past three days.,water,PHED,Ward 8 - Wright Town,Jabalpur,2026-10-18T09:03:57,closed,0
+CMP-0263,Dug-up road for cable work has not been repaired for a month.,roads,Municipal Works,Ward 25 - Rau,Indore,2026-10-18T07:49:46,closed,0
+CMP-0459,Deep potholes on the main ward road are causing accidents.,roads,Municipal Works,Ward 20 - Adhartal,Jabalpur,2026-10-18T06:49:25,closed,0
+CMP-0126,खुदाई के बाद सड़क की मरम्मत नहीं की गई है।,roads,Municipal Works,Ward 12 - Vijay Nagar,Indore,2026-10-18T06:24:41,open,0
+CMP-0710,Dug-up road for cable work has not been repaired for a month.,roads,Municipal Works,Ward 3 - Civil Lines,Jabalpur,2026-10-18T05:42:43,reopened,1
+CMP-0573,Vridhavastha pension 3 mahine se khate mein nahi aayi hai.,pension,Treasury Pension Cell,Ward 15 - Garha,Jabalpur,2026-10-18T03:39:29,closed,0
+CMP-0600,पिछले कई दिनों से बिजली की अघोषित कटौती हो रही है।,electricity,State Electricity Board,Ward 20 - Adhartal,Jabalpur,2026-10-18T03:11:31,closed,0
+CMP-0345,पिछले तीन दिनों से नल में पानी नहीं आ रहा है।,water,PHED,Ward 14 - Govindpura,Bhopal,2026-10-18T02:08:54,open,0
+CMP-0915,Disability pension stopped suddenly without any notice.,pension,Social Welfare Dept,Ward 4 - Kolar,Bhopal,2026-10-18T00:51:54,closed,0
+CMP-0736,Ration dukaan samay par nahi khulti aur gehu chawal nahi mila.,ration,Food & Civil Supplies,Ward 14 - Govindpura,Bhopal,2026-10-17T23:31:10,closed,1
+CMP-0575,"Pani nahi aa raha hai subah se, tankar bhi nahi aaya.",water,Municipal Water Works,Ward 1 - Arera,Bhopal,2026-10-17T21:38:33,in_progress,1
+CMP-0655,"Nal mein ganda pani aa raha hai, supply band hai.",water,Municipal Water Works,Ward 25 - Rau,Indore,2026-10-17T20:18:47,closed,0
+CMP-0712,राशन दुकान की ई-पॉस मशीन बार-बार खराब हो रही है।,ration,Food & Civil Supplies,Ward 8 - Wright Town,Jabalpur,2026-10-17T19:16:25,closed,0
+CMP-0230,"Pani nahi aa raha hai subah se, tankar bhi nahi aaya.",water,Municipal Water Works,Ward 4 - Kolar,Bhopal,2026-10-17T18:07:35,closed,0
+CMP-0140,राशन दुकान की ई-पॉस मशीन बार-बार खराब हो रही है।,ration,Food & Civil Supplies,Ward 3 - Civil Lines,Jabalpur,2026-10-17T16:06:17,closed,0
+CMP-0570,राशन दुकान की ई-पॉस मशीन बार-बार खराब हो रही है।,ration,Food & Civil Supplies,Ward 15 - Garha,Jabalpur,2026-10-17T15:35:47,in_progress,0
+CMP-0461,Ration dukaan samay par nahi khulti aur gehu chawal nahi mila.,ration,Food & Civil Supplies,Ward 3 - Civil Lines,Jabalpur,2026-10-17T15:17:40,in_progress,0
+CMP-0698,पिछले कई दिनों से बिजली की अघोषित कटौती हो रही है।,electricity,State Electricity Board,Ward 3 - Civil Lines,Jabalpur,2026-10-17T13:41:15,open,0
+CMP-0117,Ration dukaan samay par nahi khulti aur gehu chawal nahi mila.,ration,Food & Civil Supplies,Ward 8 - Wright Town,Jabalpur,2026-10-17T13:16:47,in_progress,0
+CMP-0518,"Baarish ke baad sadak par pani bhar jata hai, repair nahi hui.",roads,PWD,Ward 15 - Garha,Jabalpur,2026-10-17T13:04:56,in_progress,0
+CMP-0154,उचित मूल्य की दुकान समय पर नहीं खुलती और राशन नहीं मिल रहा है।,ration,Food & Civil Supplies,Ward 14 - Govindpura,Bhopal,2026-10-17T11:50:29,in_progress,0
+CMP-0430,पिछले तीन दिनों से नल में पानी नहीं आ रहा है।,water,Municipal Water Works,Ward 7 - TT Nagar,Bhopal,2026-10-17T09:00:20,closed,0
+CMP-0613,Road surface is broken and waterlogged after light rain.,roads,Municipal Works,Ward 8 - Wright Town,Jabalpur,2026-10-17T05:20:01,in_progress,0
+CMP-0342,Raat ko baar baar light jaati hai aur street light band hai.,electricity,State Electricity Board,Ward 1 - Arera,Bhopal,2026-10-17T03:37:44,closed,0
+CMP-0917,पिछले तीन महीने से वृद्धावस्था पेंशन खाते में नहीं आई है।,pension,Treasury Pension Cell,Ward 12 - Vijay Nagar,Indore,2026-10-17T03:27:04,reopened,1
+CMP-0530,सुबह की सप्लाई में पानी बहुत कम दबाव से आ रहा है।,water,PHED,Ward 19 - Rajwada,Indore,2026-10-17T02:40:00,open,0
+CMP-0256,बारिश के कारण सड़क पर जलभराव की समस्या बनी हुई है।,roads,Municipal Works,Ward 15 - Garha,Jabalpur,2026-10-17T02:29:04,closed,0
+CMP-0379,Monthly wheat and rice quota was not distributed this month.,ration,Food & Civil Supplies,Ward 19 - Rajwada,Indore,2026-10-16T20:11:18,closed,0
+CMP-0911,Raat ko baar baar light jaati hai aur street light band hai.,electricity,DISCOM,Ward 25 - Rau,Indore,2026-10-16T18:51:12,closed,0
+CMP-0901,Pension portal par approved dikhata hai par paisa nahi aaya.,pension,Treasury Pension Cell,Ward 3 - Civil Lines,Jabalpur,2026-10-16T16:57:30,closed,0
+CMP-0528,वार्ड की स्ट्रीट लाइटें एक सप्ताह से बंद पड़ी हैं।,electricity,DISCOM,Ward 8 - Wright Town,Jabalpur,2026-10-16T15:40:15,closed,0
+CMP-0672,Raat ko baar baar light jaati hai aur street light band hai.,electricity,State Electricity Board,Ward 3 - Civil Lines,Jabalpur,2026-10-16T15:35:32,closed,0
+CMP-0891,पेयजल पाइपलाइन में लीकेज के कारण गंदा पानी आ रहा है।,water,PHED,Ward 4 - Kolar,Bhopal,2026-10-16T15:19:59,open,0
+CMP-0663,Monthly wheat and rice quota was not distributed this month.,ration,Food & Civil Supplies,Ward 3 - Civil Lines,Jabalpur,2026-10-16T14:55:57,closed,1
+CMP-0854,"Main road par bade gaddhe hain, chalna mushkil ho gaya hai.",roads,Municipal Works,Ward 1 - Arera,Bhopal,2026-10-16T13:27:55,open,0
+CMP-0877,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है।,ration,Food & Civil Supplies,Ward 25 - Rau,Indore,2026-10-16T09:51:40,closed,0
+CMP-0332,Widow pension status shows approved but bank transfer is pending.,pension,Treasury Pension Cell,Ward 20 - Adhartal,Jabalpur,2026-10-16T07:57:23,closed,0
+CMP-0639,Pension portal par approved dikhata hai par paisa nahi aaya.,pension,Treasury Pension Cell,Ward 25 - Rau,Indore,2026-10-16T07:46:29,open,0
+CMP-0295,"Nal mein ganda pani aa raha hai, supply band hai.",water,Municipal Water Works,Ward 15 - Garha,Jabalpur,2026-10-16T06:15:19,open,0
+CMP-0377,"Is mahine ka ration abhi tak nahi mila, machine kharab bata rahe hain.",ration,Food & Civil Supplies,Ward 4 - Kolar,Bhopal,2026-10-16T04:36:23,closed,0
+CMP-0579,"Vidhwa pension ruki hui hai, office ke chakkar lagane pad rahe hain.",pension,Treasury Pension Cell,Ward 1 - Arera,Bhopal,2026-10-16T02:27:20,closed,0
+CMP-0410,Ward mein 4 din se pani ki supply bilkul band hai.,water,PHED,Ward 12 - Vijay Nagar,Indore,2026-10-16T00:21:53,open,0
+CMP-0770,Disability pension stopped suddenly without any notice.,pension,Social Welfare Dept,Ward 12 - Vijay Nagar,Indore,2026-10-15T23:45:34,in_progress,1
+CMP-0114,खुदाई के बाद सड़क की मरम्मत नहीं की गई है।,roads,PWD,Ward 7 - TT Nagar,Bhopal,2026-10-15T23:28:16,closed,1
+CMP-0839,Old age pension has not been credited for the last three months.,pension,Social Welfare Dept,Ward 22 - Palasia,Indore,2026-10-15T20:41:41,closed,0
+CMP-0695,मुख्य सड़क पर बड़े गड्ढे हो गए हैं जिससे दुर्घटना का खतरा है।,roads,PWD,Ward 3 - Civil Lines,Jabalpur,2026-10-15T20:40:03,in_progress,0
+CMP-0132,"Pani nahi aa raha hai subah se, tankar bhi nahi aaya.",water,Municipal Water Works,Ward 4 - Kolar,Bhopal,2026-10-15T19:36:07,closed,0
+CMP-0542,Street lights in the ward have not been working for a week.,electricity,DISCOM,Ward 4 - Kolar,Bhopal,2026-10-15T18:00:35,in_progress,0
+CMP-0732,"Baarish ke baad sadak par pani bhar jata hai, repair nahi hui.",roads,PWD,Ward 25 - Rau,Indore,2026-10-15T18:00:23,closed,0
+CMP-0192,मुख्य सड़क पर बड़े गड्ढे हो गए हैं जिससे दुर्घटना का खतरा है।,roads,PWD,Ward 14 - Govindpura,Bhopal,2026-10-15T16:33:47,closed,0
+CMP-0190,"Nal mein ganda pani aa raha hai, supply band hai.",water,Municipal Water Works,Ward 25 - Rau,Indore,2026-10-15T15:07:51,open,0
+CMP-0150,Ward mein 4 din se pani ki supply bilkul band hai.,water,Municipal Water Works,Ward 8 - Wright Town,Jabalpur,2026-10-15T13:31:57,closed,0
+CMP-0784,पिछले तीन महीने से वृद्धावस्था पेंशन खाते में नहीं आई है।,pension,Treasury Pension Cell,Ward 22 - Palasia,Indore,2026-10-15T11:06:55,closed,0
+CMP-0521,Pension portal par approved dikhata hai par paisa nahi aaya.,pension,Social Welfare Dept,Ward 15 - Garha,Jabalpur,2026-10-15T10:16:32,in_progress,0
+CMP-0502,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है।,pension,Treasury Pension Cell,Ward 4 - Kolar,Bhopal,2026-10-15T09:03:13,closed,0
+CMP-0992,उचित मूल्य की दुकान समय पर नहीं खुलती और राशन नहीं मिल रहा है।,ration,Food & Civil Supplies,Ward 7 - TT Nagar,Bhopal,2026-10-15T08:25:56,in_progress,0
+CMP-0249,Pension portal par approved dikhata hai par paisa nahi aaya.,pension,Social Welfare Dept,Ward 1 - Arera,Bhopal,2026-10-15T04:02:26,open,0
+CMP-0943,"Nal mein ganda pani aa raha hai, supply band hai.",water,PHED,Ward 12 - Vijay Nagar,Indore,2026-10-15T03:24:10,open,0
+CMP-0745,राशन दुकान की ई-पॉस मशीन बार-बार खराब हो रही है।,ration,Food & Civil Supplies,Ward 20 - Adhartal,Jabalpur,2026-10-15T01:23:29,closed,0
+CMP-0287,"Pani nahi aa raha hai subah se, tankar bhi nahi aaya.",water,PHED,Ward 14 - Govindpura,Bhopal,2026-10-14T23:57:10,closed,0
+CMP-0921,Vridhavastha pension 3 mahine se khate mein nahi aayi hai.,pension,Treasury Pension Cell,Ward 25 - Rau,Indore,2026-10-14T22:59:39,closed,0
+CMP-0157,Monthly wheat and rice quota was not distributed this month.,ration,Food & Civil Supplies,Ward 25 - Rau,Indore,2026-10-14T22:42:15,open,0
+CMP-0904,सुबह की सप्लाई में पानी बहुत कम दबाव से आ रहा है।,water,Municipal Water Works,Ward 1 - Arera,Bhopal,2026-10-14T22:31:40,closed,0
+CMP-0418,Tap water pressure is extremely low and muddy water is coming.,water,Municipal Water Works,Ward 15 - Garha,Jabalpur,2026-10-14T20:18:19,open,0
+CMP-0282,Dug-up road for cable work has not been repaired for a month.,roads,Municipal Works,Ward 25 - Rau,Indore,2026-10-14T20:11:53,closed,0
+CMP-0899,वोल्टेज बहुत कम ज्यादा हो रहा है जिससे उपकरण खराब हो रहे हैं।,electricity,DISCOM,Ward 14 - Govindpura,Bhopal,2026-10-14T19:34:25,closed,1
+CMP-0155,"Transformer se spark aa raha hai, complaint par action nahi hua.",electricity,State Electricity Board,Ward 19 - Rajwada,Indore,2026-10-14T15:38:56,open,0
+CMP-0514,"Bijli subah se gayi hui hai, transformer kharab hai.",electricity,State Electricity Board,Ward 8 - Wright Town,Jabalpur,2026-10-14T11:16:55,open,0
+CMP-0276,पिछले तीन महीने से वृद्धावस्था पेंशन खाते में नहीं आई है।,pension,Social Welfare Dept,Ward 12 - Vijay Nagar,Indore,2026-10-14T10:52:27,closed,0
+CMP-0200,"Bijli subah se gayi hui hai, transformer kharab hai.",electricity,State Electricity Board,Ward 8 - Wright Town,Jabalpur,2026-10-14T09:44:43,open,0
+CMP-0446,पिछले तीन दिनों से नल में पानी नहीं आ रहा है।,water,PHED,Ward 3 - Civil Lines,Jabalpur,2026-10-14T08:02:28,closed,0
+CMP-0934,Widow pension status shows approved but bank transfer is pending.,pension,Social Welfare Dept,Ward 22 - Palasia,Indore,2026-10-14T05:53:56,open,0
+CMP-0442,"Nal mein ganda pani aa raha hai, supply band hai.",water,Municipal Water Works,Ward 19 - Rajwada,Indore,2026-10-14T02:17:31,open,0
+CMP-0848,Sadak khudi padi hai aur mitti se dhool ud rahi hai.,roads,PWD,Ward 14 - Govindpura,Bhopal,2026-10-14T00:21:58,open,0
+CMP-0956,Pension portal par approved dikhata hai par paisa nahi aaya.,pension,Social Welfare Dept,Ward 20 - Adhartal,Jabalpur,2026-10-13T17:11:27,open,0
+CMP-0539,बारिश के कारण सड़क पर जलभराव की समस्या बनी हुई है।,roads,PWD,Ward 4 - Kolar,Bhopal,2026-10-13T17:08:48,in_progress,0
+CMP-0134,राशन दुकान की ई-पॉस मशीन बार-बार खराब हो रही है।,ration,Food & Civil Supplies,Ward 8 - Wright Town,Jabalpur,2026-10-13T14:55:05,in_progress,0
+CMP-0258,Biometric POS machine at ration shop is failing repeatedly.,ration,Food & Civil Supplies,Ward 7 - TT Nagar,Bhopal,2026-10-13T12:12:14,open,0
+CMP-0872,"Main road par bade gaddhe hain, chalna mushkil ho gaya hai.",roads,Municipal Works,Ward 7 - TT Nagar,Bhopal,2026-10-13T11:31:17,open,0
+CMP-0835,Widow pension status shows approved but bank transfer is pending.,pension,Social Welfare Dept,Ward 4 - Kolar,Bhopal,2026-10-13T10:53:42,closed,0
+CMP-0618,Voltage fluctuation is damaging household appliances.,electricity,State Electricity Board,Ward 8 - Wright Town,Jabalpur,2026-10-13T07:04:29,closed,0
+CMP-0312,Ration dukaan samay par nahi khulti aur gehu chawal nahi mila. Reply on balangirik@example.com.,ration,Food & Civil Supplies,Ward 7 - TT Nagar,Bhopal,2026-10-13T05:20:06,closed,0
+CMP-0151,Tap water pressure is extremely low and muddy water is coming.,water,Municipal Water Works,Ward 22 - Palasia,Indore,2026-10-13T04:22:15,open,0
+CMP-0420,मुख्य सड़क पर बड़े गड्ढे हो गए हैं जिससे दुर्घटना का खतरा है।,roads,Municipal Works,Ward 4 - Kolar,Bhopal,2026-10-13T03:31:17,in_progress,0
+CMP-0630,पेयजल पाइपलाइन में लीकेज के कारण गंदा पानी आ रहा है।,water,Municipal Water Works,Ward 4 - Kolar,Bhopal,2026-10-13T03:02:22,closed,0
+CMP-0738,Pension portal par approved dikhata hai par paisa nahi aaya.,pension,Social Welfare Dept,Ward 20 - Adhartal,Jabalpur,2026-10-13T01:29:39,closed,0
+CMP-0982,Road surface is broken and waterlogged after light rain.,roads,Municipal Works,Ward 19 - Rajwada,Indore,2026-10-13T00:26:24,closed,0
+CMP-0305,Widow pension status shows approved but bank transfer is pending.,pension,Social Welfare Dept,Ward 12 - Vijay Nagar,Indore,2026-10-13T00:04:45,closed,0
+CMP-0238,बारिश के कारण सड़क पर जलभराव की समस्या बनी हुई है।,roads,Municipal Works,Ward 7 - TT Nagar,Bhopal,2026-10-12T20:28:38,closed,0
+CMP-0118,"Main road par bade gaddhe hain, chalna mushkil ho gaya hai.",roads,PWD,Ward 12 - Vijay Nagar,Indore,2026-10-12T19:20:16,closed,0
+CMP-0462,"Pani nahi aa raha hai subah se, tankar bhi nahi aaya.",water,Municipal Water Works,Ward 1 - Arera,Bhopal,2026-10-12T16:47:28,closed,0
+CMP-0980,पेयजल पाइपलाइन में लीकेज के कारण गंदा पानी आ रहा है।,water,Municipal Water Works,Ward 25 - Rau,Indore,2026-10-12T16:19:14,open,0
+CMP-0395,Drinking water pipeline is leaking heavily near the main crossing.,water,Municipal Water Works,Ward 4 - Kolar,Bhopal,2026-10-12T15:25:47,closed,0
+CMP-0291,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है।,pension,Social Welfare Dept,Ward 1 - Arera,Bhopal,2026-10-12T15:19:29,closed,1
+CMP-0456,Ration card me naam hone ke baad bhi anaj kam diya ja raha hai.,ration,Food & Civil Supplies,Ward 20 - Adhartal,Jabalpur,2026-10-12T14:35:30,closed,1
+CMP-0144,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है। Call 9800080702 for update.,ration,Food & Civil Supplies,Ward 12 - Vijay Nagar,Indore,2026-10-12T10:15:20,reopened,1
+CMP-0692,Drinking water pipeline is leaking heavily near the main crossing.,water,PHED,Ward 1 - Arera,Bhopal,2026-10-12T09:50:56,closed,0
+CMP-0927,Ward mein 4 din se pani ki supply bilkul band hai.,water,PHED,Ward 7 - TT Nagar,Bhopal,2026-10-12T07:20:32,open,0
+CMP-0552,राशन दुकान की ई-पॉस मशीन बार-बार खराब हो रही है।,ration,Food & Civil Supplies,Ward 7 - TT Nagar,Bhopal,2026-10-12T04:19:11,closed,1
+CMP-0558,बारिश के कारण सड़क पर जलभराव की समस्या बनी हुई है।,roads,Municipal Works,Ward 1 - Arera,Bhopal,2026-10-12T01:25:29,open,0
+CMP-0754,Tap water pressure is extremely low and muddy water is coming.,water,PHED,Ward 22 - Palasia,Indore,2026-10-11T22:09:41,closed,0
+CMP-0228,वोल्टेज बहुत कम ज्यादा हो रहा है जिससे उपकरण खराब हो रहे हैं। Reply on bakshianvi@example.com.,electricity,State Electricity Board,Ward 22 - Palasia,Indore,2026-10-11T19:30:14,closed,0
+CMP-0352,Tap water pressure is extremely low and muddy water is coming.,water,PHED,Ward 25 - Rau,Indore,2026-10-11T16:39:19,closed,0
+CMP-0219,पिछले तीन दिनों से नल में पानी नहीं आ रहा है।,water,Municipal Water Works,Ward 25 - Rau,Indore,2026-10-11T16:25:03,open,0
+CMP-0397,Tap water pressure is extremely low and muddy water is coming.,water,PHED,Ward 1 - Arera,Bhopal,2026-10-11T13:42:29,reopened,1
+CMP-0480,Old age pension has not been credited for the last three months.,pension,Treasury Pension Cell,Ward 22 - Palasia,Indore,2026-10-11T11:26:14,reopened,1
+CMP-0804,"Vidhwa pension ruki hui hai, office ke chakkar lagane pad rahe hain.",pension,Treasury Pension Cell,Ward 4 - Kolar,Bhopal,2026-10-11T10:26:46,closed,0
+CMP-0553,Disability pension stopped suddenly without any notice.,pension,Treasury Pension Cell,Ward 25 - Rau,Indore,2026-10-11T09:49:58,closed,0
+CMP-0974,वार्ड की स्ट्रीट लाइटें एक सप्ताह से बंद पड़ी हैं।,electricity,DISCOM,Ward 3 - Civil Lines,Jabalpur,2026-10-11T08:09:32,closed,0
+CMP-0947,मुख्य सड़क पर बड़े गड्ढे हो गए हैं जिससे दुर्घटना का खतरा है।,roads,PWD,Ward 19 - Rajwada,Indore,2026-10-11T05:46:28,reopened,1
+CMP-0500,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है।,pension,Social Welfare Dept,Ward 19 - Rajwada,Indore,2026-10-11T02:59:19,in_progress,0
+CMP-0913,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है।,ration,Food & Civil Supplies,Ward 14 - Govindpura,Bhopal,2026-10-11T02:46:23,closed,1
+CMP-0902,Voltage fluctuation is damaging household appliances.,electricity,State Electricity Board,Ward 7 - TT Nagar,Bhopal,2026-10-11T02:42:48,closed,0
+CMP-0977,खुदाई के बाद सड़क की मरम्मत नहीं की गई है।,roads,PWD,Ward 7 - TT Nagar,Bhopal,2026-10-11T02:30:19,open,1
+CMP-1000,Ration dukaan samay par nahi khulti aur gehu chawal nahi mila.,ration,Food & Civil Supplies,Ward 1 - Arera,Bhopal,2026-10-10T22:25:14,closed,0
+CMP-0572,"Baarish ke baad sadak par pani bhar jata hai, repair nahi hui.",roads,PWD,Ward 7 - TT Nagar,Bhopal,2026-10-10T20:58:44,closed,0
+CMP-0827,"Baarish ke baad sadak par pani bhar jata hai, repair nahi hui.",roads,PWD,Ward 4 - Kolar,Bhopal,2026-10-10T18:43:58,open,1
+CMP-0412,Tap water pressure is extremely low and muddy water is coming.,water,PHED,Ward 25 - Rau,Indore,2026-10-10T14:30:33,closed,0
+CMP-0222,पिछले तीन महीने से वृद्धावस्था पेंशन खाते में नहीं आई है।,pension,Social Welfare Dept,Ward 20 - Adhartal,Jabalpur,2026-10-10T14:13:06,closed,0
+CMP-0496,विधवा पेंशन बिना किसी सूचना के रोक दी गई है।,pension,Social Welfare Dept,Ward 15 - Garha,Jabalpur,2026-10-10T12:12:00,closed,0
+CMP-0688,राशन दुकान की ई-पॉस मशीन बार-बार खराब हो रही है।,ration,Food & Civil Supplies,Ward 12 - Vijay Nagar,Indore,2026-10-10T11:05:40,closed,0
+CMP-0178,पेयजल पाइपलाइन में लीकेज के कारण गंदा पानी आ रहा है।,water,PHED,Ward 15 - Garha,Jabalpur,2026-10-10T08:38:17,closed,0
+CMP-0250,Dug-up road for cable work has not been repaired for a month.,roads,PWD,Ward 20 - Adhartal,Jabalpur,2026-10-10T05:46:22,in_progress,0
+CMP-0594,Drinking water pipeline is leaking heavily near the main crossing.,water,PHED,Ward 3 - Civil Lines,Jabalpur,2026-10-10T00:51:47,open,0
+CMP-0789,Raat ko baar baar light jaati hai aur street light band hai.,electricity,State Electricity Board,Ward 15 - Garha,Jabalpur,2026-10-09T21:02:05,in_progress,1
+CMP-0169,Road surface is broken and waterlogged after light rain.,roads,Municipal Works,Ward 20 - Adhartal,Jabalpur,2026-10-09T19:44:17,in_progress,0
+CMP-0348,Disability pension stopped suddenly without any notice.,pension,Treasury Pension Cell,Ward 8 - Wright Town,Jabalpur,2026-10-09T17:44:22,open,0
+CMP-0937,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है।,pension,Treasury Pension Cell,Ward 7 - TT Nagar,Bhopal,2026-10-09T16:02:11,closed,1
+CMP-0681,"Main road par bade gaddhe hain, chalna mushkil ho gaya hai.",roads,PWD,Ward 1 - Arera,Bhopal,2026-10-09T14:40:57,open,0
+CMP-0723,खुदाई के बाद सड़क की मरम्मत नहीं की गई है।,roads,PWD,Ward 25 - Rau,Indore,2026-10-09T10:47:42,closed,0
+CMP-0484,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है।,ration,Food & Civil Supplies,Ward 7 - TT Nagar,Bhopal,2026-10-09T10:46:21,closed,0
+CMP-0493,"Transformer se spark aa raha hai, complaint par action nahi hua.",electricity,DISCOM,Ward 19 - Rajwada,Indore,2026-10-09T09:25:04,closed,0
+CMP-0567,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है।,pension,Treasury Pension Cell,Ward 20 - Adhartal,Jabalpur,2026-10-09T08:03:30,open,1
+CMP-0204,Road surface is broken and waterlogged after light rain.,roads,PWD,Ward 20 - Adhartal,Jabalpur,2026-10-09T06:16:19,closed,1
+CMP-0488,Voltage fluctuation is damaging household appliances.,electricity,State Electricity Board,Ward 8 - Wright Town,Jabalpur,2026-10-09T03:16:58,closed,0
+CMP-0867,पेयजल पाइपलाइन में लीकेज के कारण गंदा पानी आ रहा है।,water,Municipal Water Works,Ward 14 - Govindpura,Bhopal,2026-10-09T00:11:12,in_progress,0
+CMP-0816,Vridhavastha pension 3 mahine se khate mein nahi aayi hai.,pension,Social Welfare Dept,Ward 15 - Garha,Jabalpur,2026-10-08T21:12:54,open,0
+CMP-0318,पिछले तीन महीने से वृद्धावस्था पेंशन खाते में नहीं आई है।,pension,Social Welfare Dept,Ward 22 - Palasia,Indore,2026-10-08T18:37:56,closed,0
+CMP-0470,Raat ko baar baar light jaati hai aur street light band hai.,electricity,State Electricity Board,Ward 1 - Arera,Bhopal,2026-10-08T18:37:34,closed,0
+CMP-0708,मुख्य सड़क पर बड़े गड्ढे हो गए हैं जिससे दुर्घटना का खतरा है।,roads,PWD,Ward 19 - Rajwada,Indore,2026-10-08T18:32:47,in_progress,0
+CMP-0743,Ration dukaan samay par nahi khulti aur gehu chawal nahi mila.,ration,Food & Civil Supplies,Ward 8 - Wright Town,Jabalpur,2026-10-08T17:23:53,closed,0
+CMP-0560,पेयजल पाइपलाइन में लीकेज के कारण गंदा पानी आ रहा है।,water,Municipal Water Works,Ward 1 - Arera,Bhopal,2026-10-08T17:01:28,closed,0
+CMP-0123,"Pani nahi aa raha hai subah se, tankar bhi nahi aaya.",water,Municipal Water Works,Ward 22 - Palasia,Indore,2026-10-08T13:14:26,closed,1
+CMP-0335,"Pani nahi aa raha hai subah se, tankar bhi nahi aaya.",water,PHED,Ward 3 - Civil Lines,Jabalpur,2026-10-08T08:22:06,closed,0
+CMP-0464,"Transformer se spark aa raha hai, complaint par action nahi hua.",electricity,State Electricity Board,Ward 4 - Kolar,Bhopal,2026-10-08T05:12:54,closed,1
+CMP-0602,"Main road par bade gaddhe hain, chalna mushkil ho gaya hai.",roads,PWD,Ward 7 - TT Nagar,Bhopal,2026-10-08T04:11:19,open,0
+CMP-0142,Old age pension has not been credited for the last three months.,pension,Treasury Pension Cell,Ward 1 - Arera,Bhopal,2026-10-08T02:32:59,closed,0
+CMP-0515,Sadak khudi padi hai aur mitti se dhool ud rahi hai.,roads,PWD,Ward 12 - Vijay Nagar,Indore,2026-10-07T22:57:53,closed,0
+CMP-0391,खुदाई के बाद सड़क की मरम्मत नहीं की गई है।,roads,PWD,Ward 20 - Adhartal,Jabalpur,2026-10-07T22:56:29,closed,0
+CMP-0202,"Transformer se spark aa raha hai, complaint par action nahi hua.",electricity,DISCOM,Ward 4 - Kolar,Bhopal,2026-10-07T22:39:48,closed,0
+CMP-0589,पिछले तीन महीने से वृद्धावस्था पेंशन खाते में नहीं आई है।,pension,Treasury Pension Cell,Ward 14 - Govindpura,Bhopal,2026-10-07T20:42:24,closed,0
+CMP-0865,खुदाई के बाद सड़क की मरम्मत नहीं की गई है।,roads,Municipal Works,Ward 19 - Rajwada,Indore,2026-10-07T19:54:25,closed,0
+CMP-0646,"Baarish ke baad sadak par pani bhar jata hai, repair nahi hui.",roads,Municipal Works,Ward 25 - Rau,Indore,2026-10-07T19:40:20,closed,0
+CMP-0315,"Transformer se spark aa raha hai, complaint par action nahi hua.",electricity,State Electricity Board,Ward 25 - Rau,Indore,2026-10-07T19:04:07,open,0
+CMP-0116,"Main road par bade gaddhe hain, chalna mushkil ho gaya hai.",roads,PWD,Ward 1 - Arera,Bhopal,2026-10-07T18:40:10,closed,0
+CMP-0195,Voltage fluctuation is damaging household appliances.,electricity,State Electricity Board,Ward 25 - Rau,Indore,2026-10-07T18:03:13,closed,0
+CMP-0855,Old age pension has not been credited for the last three months.,pension,Social Welfare Dept,Ward 7 - TT Nagar,Bhopal,2026-10-07T16:43:14,closed,0
+CMP-0908,खुदाई के बाद सड़क की मरम्मत नहीं की गई है। Call 9800022934 for update.,roads,PWD,Ward 7 - TT Nagar,Bhopal,2026-10-07T15:15:19,reopened,1
+CMP-0207,Vridhavastha pension 3 mahine se khate mein nahi aayi hai.,pension,Treasury Pension Cell,Ward 19 - Rajwada,Indore,2026-10-07T14:33:32,in_progress,0
+CMP-0900,पेयजल पाइपलाइन में लीकेज के कारण गंदा पानी आ रहा है।,water,Municipal Water Works,Ward 7 - TT Nagar,Bhopal,2026-10-07T02:49:02,closed,0
+CMP-0319,"Nal mein ganda pani aa raha hai, supply band hai.",water,PHED,Ward 19 - Rajwada,Indore,2026-10-07T01:57:13,closed,0
+CMP-0564,Disability pension stopped suddenly without any notice.,pension,Social Welfare Dept,Ward 25 - Rau,Indore,2026-10-07T01:26:00,open,0
+CMP-0489,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है।,pension,Treasury Pension Cell,Ward 20 - Adhartal,Jabalpur,2026-10-06T23:42:05,closed,0
+CMP-0562,Monthly wheat and rice quota was not distributed this month.,ration,Food & Civil Supplies,Ward 1 - Arera,Bhopal,2026-10-06T22:11:07,closed,0
+CMP-0757,विधवा पेंशन बिना किसी सूचना के रोक दी गई है।,pension,Treasury Pension Cell,Ward 19 - Rajwada,Indore,2026-10-06T21:29:44,closed,0
+CMP-0372,Ward mein 4 din se pani ki supply bilkul band hai. Call 9800037152 for update.,water,PHED,Ward 7 - TT Nagar,Bhopal,2026-10-06T19:06:14,open,0
+CMP-0694,"Pani nahi aa raha hai subah se, tankar bhi nahi aaya.",water,PHED,Ward 1 - Arera,Bhopal,2026-10-06T17:01:24,closed,0
+CMP-0561,पिछले कई दिनों से बिजली की अघोषित कटौती हो रही है।,electricity,DISCOM,Ward 4 - Kolar,Bhopal,2026-10-06T17:00:57,open,0
+CMP-0684,Old age pension has not been credited for the last three months.,pension,Social Welfare Dept,Ward 19 - Rajwada,Indore,2026-10-06T16:06:18,open,0
+CMP-0785,पेयजल पाइपलाइन में लीकेज के कारण गंदा पानी आ रहा है।,water,Municipal Water Works,Ward 20 - Adhartal,Jabalpur,2026-10-06T16:05:03,closed,0
+CMP-0753,Widow pension status shows approved but bank transfer is pending.,pension,Treasury Pension Cell,Ward 19 - Rajwada,Indore,2026-10-06T15:11:47,closed,0
+CMP-0182,Raat ko baar baar light jaati hai aur street light band hai.,electricity,State Electricity Board,Ward 25 - Rau,Indore,2026-10-06T13:30:25,closed,0
+CMP-0730,Voltage fluctuation is damaging household appliances.,electricity,DISCOM,Ward 15 - Garha,Jabalpur,2026-10-06T12:57:51,closed,0
+CMP-0700,Pension portal par approved dikhata hai par paisa nahi aaya.,pension,Treasury Pension Cell,Ward 25 - Rau,Indore,2026-10-06T12:15:31,in_progress,0
+CMP-0807,Voltage fluctuation is damaging household appliances.,electricity,State Electricity Board,Ward 8 - Wright Town,Jabalpur,2026-10-06T11:39:04,in_progress,0
+CMP-0184,राशन दुकान की ई-पॉस मशीन बार-बार खराब हो रही है।,ration,Food & Civil Supplies,Ward 19 - Rajwada,Indore,2026-10-06T11:12:35,closed,0
+CMP-0938,राशन दुकान की ई-पॉस मशीन बार-बार खराब हो रही है।,ration,Food & Civil Supplies,Ward 12 - Vijay Nagar,Indore,2026-10-06T07:00:46,reopened,1
+CMP-0742,वोल्टेज बहुत कम ज्यादा हो रहा है जिससे उपकरण खराब हो रहे हैं।,electricity,State Electricity Board,Ward 8 - Wright Town,Jabalpur,2026-10-06T06:02:03,closed,0
+CMP-0121,Widow pension status shows approved but bank transfer is pending.,pension,Treasury Pension Cell,Ward 19 - Rajwada,Indore,2026-10-06T04:01:33,closed,1
+CMP-0824,विधवा पेंशन बिना किसी सूचना के रोक दी गई है।,pension,Treasury Pension Cell,Ward 20 - Adhartal,Jabalpur,2026-10-06T03:03:19,in_progress,0
+CMP-0832,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है।,pension,Social Welfare Dept,Ward 25 - Rau,Indore,2026-10-06T02:47:53,reopened,1
+CMP-0862,खुदाई के बाद सड़क की मरम्मत नहीं की गई है।,roads,Municipal Works,Ward 20 - Adhartal,Jabalpur,2026-10-06T01:05:16,in_progress,0
+CMP-0487,Tap water pressure is extremely low and muddy water is coming.,water,Municipal Water Works,Ward 3 - Civil Lines,Jabalpur,2026-10-06T00:17:10,open,0
+CMP-0109,Road surface is broken and waterlogged after light rain.,roads,Municipal Works,Ward 7 - TT Nagar,Bhopal,2026-10-05T23:49:11,closed,0
+CMP-0883,Pension portal par approved dikhata hai par paisa nahi aaya.,pension,Treasury Pension Cell,Ward 3 - Civil Lines,Jabalpur,2026-10-05T22:01:42,closed,0
+CMP-0726,"Is mahine ka ration abhi tak nahi mila, machine kharab bata rahe hain.",ration,Food & Civil Supplies,Ward 1 - Arera,Bhopal,2026-10-05T20:58:14,in_progress,0
+CMP-0218,Old age pension has not been credited for the last three months.,pension,Treasury Pension Cell,Ward 14 - Govindpura,Bhopal,2026-10-05T19:07:44,closed,1
+CMP-0632,Disability pension stopped suddenly without any notice.,pension,Treasury Pension Cell,Ward 1 - Arera,Bhopal,2026-10-05T18:41:47,closed,0
+CMP-0306,Dug-up road for cable work has not been repaired for a month.,roads,Municipal Works,Ward 3 - Civil Lines,Jabalpur,2026-10-05T16:43:10,closed,0
+CMP-0292,वोल्टेज बहुत कम ज्यादा हो रहा है जिससे उपकरण खराब हो रहे हैं।,electricity,DISCOM,Ward 19 - Rajwada,Indore,2026-10-05T16:09:06,closed,0
+CMP-0478,वार्ड की स्ट्रीट लाइटें एक सप्ताह से बंद पड़ी हैं।,electricity,DISCOM,Ward 20 - Adhartal,Jabalpur,2026-10-05T14:24:31,open,0
+CMP-0477,मुख्य सड़क पर बड़े गड्ढे हो गए हैं जिससे दुर्घटना का खतरा है।,roads,Municipal Works,Ward 20 - Adhartal,Jabalpur,2026-10-05T13:00:26,closed,0
+CMP-0211,Ration card me naam hone ke baad bhi anaj kam diya ja raha hai.,ration,Food & Civil Supplies,Ward 25 - Rau,Indore,2026-10-05T11:43:40,closed,1
+CMP-0861,खुदाई के बाद सड़क की मरम्मत नहीं की गई है।,roads,PWD,Ward 20 - Adhartal,Jabalpur,2026-10-05T07:48:01,in_progress,0
+CMP-0191,विधवा पेंशन बिना किसी सूचना के रोक दी गई है।,pension,Social Welfare Dept,Ward 22 - Palasia,Indore,2026-10-05T06:33:59,open,0
+CMP-0645,पेयजल पाइपलाइन में लीकेज के कारण गंदा पानी आ रहा है।,water,PHED,Ward 15 - Garha,Jabalpur,2026-10-05T04:12:17,in_progress,0
+CMP-0281,Deep potholes on the main ward road are causing accidents.,roads,Municipal Works,Ward 12 - Vijay Nagar,Indore,2026-10-05T03:35:33,reopened,1
+CMP-0638,सुबह की सप्लाई में पानी बहुत कम दबाव से आ रहा है।,water,Municipal Water Works,Ward 3 - Civil Lines,Jabalpur,2026-10-05T02:51:57,open,1
+CMP-0580,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है।,pension,Social Welfare Dept,Ward 14 - Govindpura,Bhopal,2026-10-05T02:27:54,closed,0
+CMP-0253,Sadak khudi padi hai aur mitti se dhool ud rahi hai.,roads,Municipal Works,Ward 7 - TT Nagar,Bhopal,2026-10-05T01:28:05,closed,1
+CMP-0616,Frequent unscheduled power cuts lasting 5 to 6 hours daily.,electricity,State Electricity Board,Ward 3 - Civil Lines,Jabalpur,2026-10-05T00:39:51,reopened,1
+CMP-0593,Disability pension stopped suddenly without any notice.,pension,Treasury Pension Cell,Ward 12 - Vijay Nagar,Indore,2026-10-04T21:56:02,reopened,1
+CMP-0641,खुदाई के बाद सड़क की मरम्मत नहीं की गई है।,roads,Municipal Works,Ward 12 - Vijay Nagar,Indore,2026-10-04T20:07:52,closed,0
+CMP-0577,सुबह की सप्लाई में पानी बहुत कम दबाव से आ रहा है।,water,PHED,Ward 7 - TT Nagar,Bhopal,2026-10-04T18:33:47,closed,0
+CMP-0354,Deep potholes on the main ward road are causing accidents.,roads,PWD,Ward 12 - Vijay Nagar,Indore,2026-10-04T18:10:00,reopened,1
+CMP-0563,Old age pension has not been credited for the last three months.,pension,Social Welfare Dept,Ward 7 - TT Nagar,Bhopal,2026-10-04T16:34:35,open,0
+CMP-0455,Ration dukaan samay par nahi khulti aur gehu chawal nahi mila.,ration,Food & Civil Supplies,Ward 15 - Garha,Jabalpur,2026-10-04T16:03:11,reopened,1
+CMP-0322,Voltage fluctuation is damaging household appliances.,electricity,State Electricity Board,Ward 1 - Arera,Bhopal,2026-10-04T15:37:13,closed,0
+CMP-0188,Voltage fluctuation is damaging household appliances.,electricity,State Electricity Board,Ward 25 - Rau,Indore,2026-10-04T15:10:49,in_progress,0
+CMP-0402,Ration card me naam hone ke baad bhi anaj kam diya ja raha hai.,ration,Food & Civil Supplies,Ward 3 - Civil Lines,Jabalpur,2026-10-04T13:36:28,open,0
+CMP-0302,Vridhavastha pension 3 mahine se khate mein nahi aayi hai.,pension,Social Welfare Dept,Ward 25 - Rau,Indore,2026-10-04T12:29:55,closed,0
+CMP-0702,बारिश के कारण सड़क पर जलभराव की समस्या बनी हुई है।,roads,PWD,Ward 19 - Rajwada,Indore,2026-10-04T12:23:09,open,1
+CMP-0197,"Baarish ke baad sadak par pani bhar jata hai, repair nahi hui.",roads,Municipal Works,Ward 15 - Garha,Jabalpur,2026-10-04T11:54:54,closed,0
+CMP-0351,दिव्यांग पेंशन स्वीकृत होने के बावजूद भुगतान लंबित है।,pension,Treasury Pension Cell,Ward 22 - Palasia,Indore,2026-10-04T10:54:55,closed,0
+CMP-0656,"Main road par bade gaddhe hain, chalna mushkil ho gaya hai.",roads,PWD,Ward 15 - Garha,Jabalpur,2026-10-04T10:33:28,reopened,1
+CMP-0495,Vridhavastha pension 3 mahine se khate mein nahi aayi hai.,pension,Treasury Pension Cell,Ward 22 - Palasia,Indore,2026-10-04T06:42:41,in_progress,0
+CMP-0926,Ration card me naam hone ke baad bhi anaj kam diya ja raha hai.,ration,Food & Civil Supplies,Ward 8 - Wright Town,Jabalpur,2026-10-04T06:28:24,closed,0
+CMP-0498,"Bijli subah se gayi hui hai, transformer kharab hai.",electricity,State Electricity Board,Ward 7 - TT Nagar,Bhopal,2026-10-04T04:36:36,closed,0
+CMP-0970,खुदाई के बाद सड़क की मरम्मत नहीं की गई है।,roads,PWD,Ward 7 - TT Nagar,Bhopal,2026-10-04T04:23:28,closed,0
+CMP-0765,"Baarish ke baad sadak par pani bhar jata hai, repair nahi hui.",roads,Municipal Works,Ward 4 - Kolar,Bhopal,2026-10-04T02:27:00,reopened,1
+CMP-0778,विधवा पेंशन बिना किसी सूचना के रोक दी गई है।,pension,Social Welfare Dept,Ward 4 - Kolar,Bhopal,2026-10-04T02:25:32,in_progress,1
+CMP-0275,इस महीने का गेहूं और चावल अभी तक वितरित नहीं किया गया है।,ration,Food & Civil Supplies,Ward 19 - Rajwada,Indore,2026-10-04T02:21:55,reopened,1
+CMP-0648,वोल्टेज बहुत कम ज्यादा हो रहा है जिससे उपकरण खराब हो रहे हैं।,electricity,DISCOM,Ward 25 - Rau,Indore,2026-10-03T22:21:25,closed,0
+CMP-0370,Road surface is broken and waterlogged after light rain.,roads,PWD,Ward 8 - Wright Town,Jabalpur,2026-10-03T16:49:14,closed,1
+CMP-0365,Deep potholes on the main ward road are causing accidents.,roads,Municipal Works,Ward 3 - Civil Lines,Jabalpur,2026-10-03T16:37:59,in_progress,1
+CMP-0609,Ward mein 4 din se pani ki supply bilkul band hai.,water,Municipal Water Works,Ward 1 - Arera,Bhopal,2026-10-03T16:28:41,in_progress,0
+CMP-0931,पिछले तीन महीने से वृद्धावस्था पेंशन खाते में नहीं आई है।,pension,Treasury Pension Cell,Ward 1 - Arera,Bhopal,2026-10-03T09:01:34,open,0
+CMP-0339,पेयजल पाइपलाइन में लीकेज के कारण गंदा पानी आ रहा है। Reply on virajtiwari@example.com.,water,Municipal Water Works,Ward 4 - Kolar,Bhopal,2026-10-03T08:29:23,closed,0
+CMP-0215,खुदाई के बाद सड़क की मरम्मत नहीं की गई है।,roads,PWD,Ward 7 - TT Nagar,Bhopal,2026-10-03T04:05:36,closed,0
+CMP-0716,बारिश के कारण सड़क पर जलभराव की समस्या बनी हुई है।,roads,Municipal Works,Ward 7 - TT Nagar,Bhopal,2026-10-03T03:56:16,closed,0
+CMP-0298,Sadak khudi padi hai aur mitti se dhool ud rahi hai.,roads,PWD,Ward 20 - Adhartal,Jabalpur,2026-10-03T03:28:27,open,0
+CMP-0390,पेयजल पाइपलाइन में लीकेज के कारण गंदा पानी आ रहा है।,water,Municipal Water Works,Ward 25 - Rau,Indore,2026-10-03T01:55:07,closed,0
+CMP-0526,"Transformer se spark aa raha hai, complaint par action nahi hua.",electricity,State Electricity Board,Ward 7 - TT Nagar,Bhopal,2026-10-02T23:32:47,closed,0
+CMP-0416,Biometric POS machine at ration shop is failing repeatedly.,ration,Food & Civil Supplies,Ward 1 - Arera,Bhopal,2026-10-02T23:20:50,closed,0
+CMP-0340,उचित मूल्य की दुकान समय पर नहीं खुलती और राशन नहीं मिल रहा है।,ration,Food & Civil Supplies,Ward 19 - Rajwada,Indore,2026-10-02T22:48:50,closed,0
+CMP-0428,Voltage fluctuation is damaging household appliances.,electricity,DISCOM,Ward 15 - Garha,Jabalpur,2026-10-02T22:41:37,open,0
+CMP-0346,"Bijli subah se gayi hui hai, transformer kharab hai.",electricity,State Electricity Board,Ward 3 - Civil Lines,Jabalpur,2026-10-02T21:54:40,open,0
+CMP-0752,Drinking water pipeline is leaking heavily near the main crossing.,water,PHED,Ward 22 - Palasia,Indore,2026-10-02T21:32:55,reopened,1
+CMP-0165,Road surface is broken and waterlogged after light rain.,roads,Municipal Works,Ward 4 - Kolar,Bhopal,2026-10-02T20:07:03,open,0
+CMP-0423,Biometric POS machine at ration shop is failing repeatedly.,ration,Food & Civil Supplies,Ward 14 - Govindpura,Bhopal,2026-10-02T18:43:40,closed,1
+CMP-0533,वार्ड की स्ट्रीट लाइटें एक सप्ताह से बंद पड़ी हैं।,electricity,DISCOM,Ward 19 - Rajwada,Indore,2026-10-02T18:05:14,closed,1
+CMP-0284,"Is mahine ka ration abhi tak nahi mila, machine kharab bata rahe hain.",ration,Food & Civil Supplies,Ward 14 - Govindpura,Bhopal,2026-10-02T17:45:42,closed,0
+CMP-0969,Fair price shop is closed during working hours and ration is delayed. Call 9800076131 for update.,ration,Food & Civil Supplies,Ward 19 - Rajwada,Indore,2026-10-02T17:13:21,closed,0
+CMP-0185,विधवा पेंशन बिना किसी सूचना के रोक दी गई है।,pension,Treasury Pension Cell,Ward 8 - Wright Town,Jabalpur,2026-10-02T14:06:29,closed,0
+CMP-0759,पिछले कई दिनों से बिजली की अघोषित कटौती हो रही है।,electricity,State Electricity Board,Ward 8 - Wright Town,Jabalpur,2026-10-02T13:59:10,open,0
+CMP-0355,पेयजल पाइपलाइन में लीकेज के कारण गंदा पानी आ रहा है।,water,PHED,Ward 20 - Adhartal,Jabalpur,2026-10-02T13:08:37,closed,0
